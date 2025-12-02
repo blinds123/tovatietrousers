@@ -1010,19 +1010,19 @@
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
 
-      <img src="images/product/product-02.jpeg" alt="Matching Accessories" class="popup-image">
+      <img src="images/order-bump/earrings.jpg" alt="Rose Gold Crystal Drop Earrings" class="popup-image">
 
-      <p class="popup-hook">okay but this combo though</p>
+      <p class="popup-hook">wait these earrings tho</p>
 
       <div class="popup-review">
-        <span style="color: var(--color-primary);">&#9733;&#9733;&#9733;&#9733;&#9733;</span> "got both and im literally obsessed" - emma, 19
+        <span style="color: var(--color-primary);">&#9733;&#9733;&#9733;&#9733;&#9733;</span> "the earrings w the dress??? literal perfection" - sophia, 21
       </div>
 
-      <p class="popup-social">2,847 people styled it this way</p>
+      <p class="popup-social">3,241 people added the matching set</p>
 
-      <p class="popup-price">just $10 more (trust me)</p>
+      <p class="popup-price">rose gold crystal drops - just $10</p>
 
-      <button class="popup-btn-accept" onclick="acceptBump()">add both</button>
+      <button class="popup-btn-accept" onclick="acceptBump()">add the earrings</button>
       <button class="popup-btn-decline" onclick="declineBump()">just the dress</button>
     </div>
   </div>
@@ -1139,7 +1139,7 @@
       btn.classList.add('loading');
 
       try {
-        const response = await fetch('/netlify/functions/buy-now', {
+        const response = await fetch('/.netlify/functions/buy-now', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ amountUSD: amount })
