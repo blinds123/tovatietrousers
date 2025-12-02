@@ -327,6 +327,124 @@
       color: var(--color-primary);
     }
 
+    /* Product Tabs */
+    .product-tabs {
+      margin-top: 32px;
+      text-align: left;
+    }
+
+    .tabs-header {
+      display: flex;
+      gap: 0;
+      border-bottom: 2px solid var(--color-border);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 14px 16px;
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--color-text-light);
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: var(--color-primary);
+    }
+
+    .tab-btn.active {
+      color: var(--color-primary);
+      border-bottom-color: var(--color-primary);
+      font-weight: 600;
+    }
+
+    .tabs-content {
+      padding: 24px 0;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .tab-panel p {
+      margin-bottom: 12px;
+      color: var(--color-text);
+      line-height: 1.7;
+    }
+
+    .size-chart {
+      background: var(--color-background-alt);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .size-row {
+      display: flex;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .size-row:last-child {
+      border-bottom: none;
+    }
+
+    .size-row span:first-child {
+      font-weight: 600;
+      width: 40px;
+      color: var(--color-primary);
+    }
+
+    .size-row span:last-child {
+      color: var(--color-text-light);
+      font-size: 0.9rem;
+    }
+
+    .size-note {
+      margin-top: 16px;
+      font-size: 0.875rem;
+      color: var(--color-text-light);
+      font-style: italic;
+    }
+
+    .info-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .info-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--color-border);
+      color: var(--color-text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info-list li:last-child {
+      border-bottom: none;
+    }
+
+    .info-list li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--color-primary);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
     /* Worn by Favorites */
     .worn-by-favorites {
       background: linear-gradient(180deg, #fdfbfb 0%, #faf8f8 100%);
@@ -472,65 +590,6 @@
       font-size: 0.95rem;
       line-height: 1.6;
       color: var(--color-text);
-    }
-
-    /* Accordions */
-    .accordion-section {
-      padding: 40px 0;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    .accordion {
-      border: 1px solid var(--color-border);
-      border-radius: 12px;
-      overflow: hidden;
-      margin-bottom: 12px;
-      background: white;
-    }
-
-    .accordion-header {
-      padding: 20px 24px;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-weight: 600;
-      color: var(--color-text);
-      background: white;
-      border: none;
-      width: 100%;
-      text-align: left;
-      font-size: 1rem;
-    }
-
-    .accordion-header:hover {
-      background: var(--color-background-alt);
-    }
-
-    .accordion-icon {
-      transition: transform 0.3s ease;
-    }
-
-    .accordion.open .accordion-icon {
-      transform: rotate(180deg);
-    }
-
-    .accordion-content {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease;
-    }
-
-    .accordion.open .accordion-content {
-      max-height: 500px;
-    }
-
-    .accordion-body {
-      padding: 0 24px 24px;
-      color: var(--color-text-light);
-      line-height: 1.8;
-      white-space: pre-line;
     }
 
     /* FOMO Notification */
@@ -841,6 +900,51 @@
             Secure Checkout
           </div>
         </div>
+
+        <!-- Product Details Tabs -->
+        <div class="product-tabs">
+          <div class="tabs-header">
+            <button class="tab-btn active" data-tab="description">Description</button>
+            <button class="tab-btn" data-tab="sizing">Size Guide</button>
+            <button class="tab-btn" data-tab="shipping">Shipping</button>
+            <button class="tab-btn" data-tab="returns">Returns</button>
+          </div>
+          <div class="tabs-content">
+            <div class="tab-panel active" id="tab-description">
+              <p>Introducing the Reilly Dress - your new go-to for unforgettable nights out. This stunning port burgundy mini dress features exquisite crystal and jewel embellishments along the neckline and delicate straps, creating an eye-catching focal point that catches the light with every move.</p>
+              <p>Crafted from a luxurious blend of 85% polyester and 15% rayon, the Reilly Dress offers a flattering silhouette that hugs your curves in all the right places while remaining comfortable enough to dance the night away.</p>
+              <p><strong>Originally $485 from Retrofete</strong> - now yours for just $59.</p>
+            </div>
+            <div class="tab-panel" id="tab-sizing">
+              <div class="size-chart">
+                <div class="size-row"><span>XS</span><span>Bust 30-32" | Waist 23-25" | Hips 33-35"</span></div>
+                <div class="size-row"><span>S</span><span>Bust 32-34" | Waist 25-27" | Hips 35-37"</span></div>
+                <div class="size-row"><span>M</span><span>Bust 34-36" | Waist 27-29" | Hips 37-39"</span></div>
+                <div class="size-row"><span>L</span><span>Bust 36-38" | Waist 29-31" | Hips 39-41"</span></div>
+                <div class="size-row"><span>XL</span><span>Bust 38-40" | Waist 31-33" | Hips 41-43"</span></div>
+              </div>
+              <p class="size-note">Model is 5'10" and wears size S. True to size with slight stretch.</p>
+            </div>
+            <div class="tab-panel" id="tab-shipping">
+              <ul class="info-list">
+                <li>Standard Shipping: 5-7 business days</li>
+                <li>Orders ship within 1-2 business days</li>
+                <li>Free shipping on all orders over $50</li>
+                <li>Tracking emailed once shipped</li>
+                <li>Pre-orders ship Dec 15</li>
+              </ul>
+            </div>
+            <div class="tab-panel" id="tab-returns">
+              <ul class="info-list">
+                <li>30-day easy returns on full-price items</li>
+                <li>Items must be unworn with tags attached</li>
+                <li>Free returns - prepaid label provided</li>
+                <li>Refunds processed within 5-7 business days</li>
+                <li>Pre-order items are final sale</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -883,84 +987,11 @@
     </div>
   </section>
 
-  <!-- Accordions -->
-  <section class="accordion-section">
-    <div class="container">
-      <div class="accordion" id="accordion-desc">
-        <button class="accordion-header" onclick="toggleAccordion('accordion-desc')">
-          <span>Description</span>
-          <span class="accordion-icon">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-body">Introducing the Reilly Dress - your new go-to for unforgettable nights out. This stunning port burgundy mini dress features exquisite crystal and jewel embellishments along the neckline and delicate straps, creating an eye-catching focal point that catches the light with every move.
-
-Crafted from a luxurious blend of 85% polyester and 15% rayon, the Reilly Dress offers a flattering silhouette that hugs your curves in all the right places while remaining comfortable enough to dance the night away.
-
-Originally retailing for $485 from luxury brand Retrofete, we're bringing you this showstopping piece at an incredible price.</div>
-        </div>
-      </div>
-
-      <div class="accordion" id="accordion-size">
-        <button class="accordion-header" onclick="toggleAccordion('accordion-size')">
-          <span>Size Guide</span>
-          <span class="accordion-icon">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-body">XS: Bust 30-32" | Waist 23-25" | Hips 33-35"
-S: Bust 32-34" | Waist 25-27" | Hips 35-37"
-M: Bust 34-36" | Waist 27-29" | Hips 37-39"
-L: Bust 36-38" | Waist 29-31" | Hips 39-41"
-XL: Bust 38-40" | Waist 31-33" | Hips 41-43"
-
-Model is 5'10" and wears size Small
-True to size fit with slight stretch
-If between sizes, we recommend sizing up</div>
-        </div>
-      </div>
-
-      <div class="accordion" id="accordion-shipping">
-        <button class="accordion-header" onclick="toggleAccordion('accordion-shipping')">
-          <span>Shipping</span>
-          <span class="accordion-icon">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-body">Standard Shipping: 5-7 business days
-Orders ship within 1-2 business days
-Free shipping on all orders over $50
-Tracking emailed once shipped
-Pre-orders ship Dec 15</div>
-        </div>
-      </div>
-
-      <div class="accordion" id="accordion-returns">
-        <button class="accordion-header" onclick="toggleAccordion('accordion-returns')">
-          <span>Returns</span>
-          <span class="accordion-icon">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </button>
-        <div class="accordion-content">
-          <div class="accordion-body">30-day easy returns on all full-price items
-Items must be unworn with tags attached
-Free returns - prepaid label provided
-Refunds processed within 5-7 business days
-Pre-order items are final sale</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Footer -->
   <footer>
     <div class="footer-links">
-      <a href="#accordion-shipping">Shipping</a>
-      <a href="#accordion-returns">Returns</a>
+      <a href="#" onclick="switchTab('shipping'); return false;">Shipping</a>
+      <a href="#" onclick="switchTab('returns'); return false;">Returns</a>
       <a href="mailto:support@reillydress.com">Contact</a>
       <a href="#">Privacy Policy</a>
     </div>
@@ -1061,10 +1092,31 @@ Pre-order items are final sale</div>
       });
     });
 
-    // Accordion
-    function toggleAccordion(id) {
-      const acc = document.getElementById(id);
-      acc.classList.toggle('open');
+    // Tabs functionality
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tabId = btn.dataset.tab;
+        switchTab(tabId);
+      });
+    });
+
+    function switchTab(tabId) {
+      tabBtns.forEach(b => b.classList.remove('active'));
+      tabPanels.forEach(p => p.classList.remove('active'));
+
+      const targetBtn = document.querySelector(`[data-tab="${tabId}"]`);
+      const targetPanel = document.getElementById(`tab-${tabId}`);
+
+      if (targetBtn) targetBtn.classList.add('active');
+      if (targetPanel) targetPanel.classList.add('active');
+
+      // Scroll to tabs if called from footer
+      if (window.scrollY > 500) {
+        document.querySelector('.product-tabs').scrollIntoView({ behavior: 'smooth' });
+      }
     }
 
     // FOMO: XL sells out after 15 seconds
