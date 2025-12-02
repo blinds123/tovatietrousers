@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reilly Dress - Crystal Embellished Mini in Port</title>
+  <meta name="description" content="The Reilly Dress in port burgundy - stunning crystal embellished mini dress. Originally $485, now just $59.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-primary: #722F37;
+      --color-primary-dark: #5A2429;
+      --color-secondary: #B76E79;
+      --color-secondary-light: #D4939E;
+      --color-background: #FDF8F5;
+      --color-background-alt: #F9F0EB;
+      --color-text: #2D2926;
+      --color-text-light: #6B6460;
+      --color-accent: #8B2635;
+      --color-accent-light: #F5E6E8;
+      --color-success: #2F7246;
+      --color-border: #E8DDD6;
+      --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-secondary: 'Playfair Display', Georgia, serif;
+      --shadow-sm: 0 1px 2px 0 rgba(45, 41, 38, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(45, 41, 38, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(45, 41, 38, 0.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-primary);
+      background: var(--color-background);
+      color: var(--color-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero Badge */
+    .hero-badge {
+      background: var(--color-primary);
+      color: white;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Gallery */
+    .gallery-section {
+      padding: 20px 0;
+    }
+
+    .gallery {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .main-image {
+      width: 100%;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .main-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .thumbnail-slider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .thumbnails {
+      display: flex;
+      gap: 10px;
+    }
+
+    .thumbnail {
+      width: 70px;
+      height: 90px;
+      border: 2px solid var(--color-border);
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      padding: 0;
+      background: none;
+    }
+
+    .thumbnail:hover, .thumbnail.active {
+      border-color: var(--color-primary);
+    }
+
+    .thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slider-nav {
+      background: var(--color-background-alt);
+      border: 1px solid var(--color-border);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text);
+      transition: all 0.2s;
+    }
+
+    .slider-nav:hover {
+      background: var(--color-primary);
+      color: white;
+      border-color: var(--color-primary);
+    }
+
+    /* Product Info */
+    .product-section {
+      padding: 30px 0;
+    }
+
+    .product-info {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .product-title {
+      font-family: var(--font-secondary);
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 12px;
+    }
+
+    .product-tagline {
+      font-size: 1.1rem;
+      color: var(--color-text-light);
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .price-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .price-current {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    .price-original {
+      font-size: 1.25rem;
+      color: var(--color-text-light);
+      text-decoration: line-through;
+    }
+
+    .price-badge {
+      background: var(--color-accent-light);
+      color: var(--color-accent);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    /* Size Selector */
+    .size-selector {
+      margin-bottom: 24px;
+    }
+
+    .size-selector h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .size-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .size-option {
+      min-width: 50px;
+      padding: 12px 16px;
+      border: 2px solid var(--color-border);
+      background: white;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+    }
+
+    .size-option:hover:not(.sold-out):not(.selected) {
+      border-color: var(--color-primary);
+    }
+
+    .size-option.selected {
+      border-color: var(--color-primary);
+      background: var(--color-primary);
+      color: white;
+    }
+
+    .size-option.sold-out {
+      background: var(--color-background-alt);
+      color: var(--color-text-light);
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+
+    .sold-out-badge {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--color-accent);
+      margin-top: 2px;
+    }
+
+    .size-guide-link {
+      margin-top: 12px;
+    }
+
+    .text-link {
+      color: var(--color-primary);
+      text-decoration: underline;
+      font-size: 0.875rem;
+    }
+
+    /* CTA Buttons */
+    .cta-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      padding: 16px 32px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--color-primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--color-primary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-secondary {
+      background: white;
+      color: var(--color-primary);
+      border: 2px solid var(--color-primary);
+    }
+
+    .btn-secondary:hover {
+      background: var(--color-accent-light);
+    }
+
+    .btn-subtitle {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 400;
+      opacity: 0.9;
+    }
+
+    /* Trust Badges */
+    .trust-badges {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      border-top: 1px solid var(--color-border);
+      margin-top: 20px;
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--color-text-light);
+    }
+
+    .trust-badge svg {
+      width: 20px;
+      height: 20px;
+      color: var(--color-primary);
+    }
+
+    /* Worn by Favorites */
+    .worn-by-favorites {
+      background: linear-gradient(180deg, #fdfbfb 0%, #faf8f8 100%);
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    .worn-by-title {
+      font-family: var(--font-secondary);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 32px;
+    }
+
+    .influencer-bar {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .influencer-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .influencer-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .influencer-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--color-primary);
+      box-shadow: 0 4px 12px rgba(114, 47, 55, 0.15);
+    }
+
+    .influencer-name {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .influencer-handle {
+      font-size: 0.75rem;
+      color: var(--color-primary);
+      opacity: 0.8;
+    }
+
+    /* Testimonials */
+    .testimonials-section {
+      padding: 60px 0;
+      background: white;
+    }
+
+    .section-title {
+      font-family: var(--font-secondary);
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 40px;
+      color: var(--color-text);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: var(--color-background);
+      border-radius: 12px;
+      padding: 24px;
+      border: 1px solid var(--color-border);
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .testimonial-image {
+      width: 100%;
+      max-width: 200px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+
+    .testimonial-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--color-primary);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .testimonial-meta {
+      flex: 1;
+    }
+
+    .testimonial-name {
+      font-weight: 600;
+      color: var(--color-text);
+      text-transform: capitalize;
+    }
+
+    .testimonial-platform {
+      font-size: 0.75rem;
+      color: var(--color-text-light);
+    }
+
+    .testimonial-rating {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 8px;
+    }
+
+    .star {
+      color: var(--color-primary);
+    }
+
+    .star-empty {
+      color: var(--color-border);
+    }
+
+    .testimonial-text {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--color-text);
+    }
+
+    /* Accordions */
+    .accordion-section {
+      padding: 40px 0;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .accordion {
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      background: white;
+    }
+
+    .accordion-header {
+      padding: 20px 24px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      color: var(--color-text);
+      background: white;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-size: 1rem;
+    }
+
+    .accordion-header:hover {
+      background: var(--color-background-alt);
+    }
+
+    .accordion-icon {
+      transition: transform 0.3s ease;
+    }
+
+    .accordion.open .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .accordion.open .accordion-content {
+      max-height: 500px;
+    }
+
+    .accordion-body {
+      padding: 0 24px 24px;
+      color: var(--color-text-light);
+      line-height: 1.8;
+      white-space: pre-line;
+    }
+
+    /* FOMO Notification */
+    .fomo-notification {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--color-primary);
+      color: white;
+      padding: 16px 24px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-lg);
+      z-index: 1000;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+
+    .fomo-notification.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Order Bump Popup */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+
+    .popup-overlay.show {
+      display: flex;
+    }
+
+    .popup-content {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+
+    .popup-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-text-light);
+    }
+
+    .popup-image {
+      width: 100%;
+      max-width: 280px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .popup-hook {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 16px;
+    }
+
+    .popup-review {
+      background: var(--color-background);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .popup-social {
+      font-size: 0.9rem;
+      color: var(--color-text-light);
+      margin-bottom: 12px;
+    }
+
+    .popup-price {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-bottom: 20px;
+    }
+
+    .popup-btn-accept {
+      width: 100%;
+      padding: 16px;
+      background: var(--color-primary);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 12px;
+      transition: all 0.2s;
+    }
+
+    .popup-btn-accept:hover {
+      background: var(--color-primary-dark);
+    }
+
+    .popup-btn-decline {
+      background: none;
+      border: none;
+      color: var(--color-text-light);
+      font-size: 0.9rem;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .popup-btn-decline:hover {
+      color: var(--color-text);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--color-text);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.875rem;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-copy {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.75rem;
+    }
+
+    /* Loading state */
+    .btn.loading {
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    .btn.loading::after {
+      content: "";
+      width: 16px;
+      height: 16px;
+      border: 2px solid transparent;
+      border-top-color: currentColor;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin-left: 8px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .product-title {
+        font-size: 1.75rem;
+      }
+
+      .price-section {
+        flex-wrap: wrap;
+      }
+
+      .trust-badges {
+        gap: 16px;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .influencer-bar {
+        gap: 32px;
+      }
+
+      .influencer-avatar {
+        width: 56px;
+        height: 56px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Badge -->
+  <div class="hero-badge">
+    Trending Now - Over 2,000 Sold This Week
+  </div>
+
+  <!-- Gallery -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="gallery">
+        <div class="main-image">
+          <img src="images/product/product-01.jpeg" alt="Reilly Dress - Port Burgundy Embellished Mini" id="mainImage">
+        </div>
+        <div class="thumbnail-slider">
+          <button class="slider-nav prev" aria-label="Previous">&lt;</button>
+          <div class="thumbnails">
+            <button class="thumbnail active" data-image="images/product/product-01.jpeg">
+              <img src="images/product/product-01.jpeg" alt="View 1">
+            </button>
+            <button class="thumbnail" data-image="images/product/product-02.jpeg">
+              <img src="images/product/product-02.jpeg" alt="View 2">
+            </button>
+            <button class="thumbnail" data-image="images/product/product-03.jpeg">
+              <img src="images/product/product-03.jpeg" alt="View 3">
+            </button>
+            <button class="thumbnail" data-image="images/product/product-04.jpeg">
+              <img src="images/product/product-04.jpeg" alt="View 4">
+            </button>
+          </div>
+          <button class="slider-nav next" aria-label="Next">&gt;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Info -->
+  <section class="product-section">
+    <div class="container">
+      <div class="product-info">
+        <h1 class="product-title">Reilly Dress</h1>
+        <p class="product-tagline">Crystal Embellished Mini in Port</p>
+
+        <div class="price-section">
+          <span class="price-current">$59</span>
+          <span class="price-original">$129</span>
+          <span class="price-badge">Save 54%</span>
+        </div>
+
+        <!-- Size Selector -->
+        <div class="size-selector">
+          <h3>Select Size</h3>
+          <div class="size-options">
+            <button class="size-option sold-out" data-size="XXS" disabled>
+              <span class="size-label">XXS</span>
+              <span class="sold-out-badge">Sold Out</span>
+            </button>
+            <button class="size-option sold-out" data-size="XS" disabled>
+              <span class="size-label">XS</span>
+              <span class="sold-out-badge">Sold Out</span>
+            </button>
+            <button class="size-option" data-size="S">S</button>
+            <button class="size-option selected" data-size="M">M</button>
+            <button class="size-option" data-size="L">L</button>
+            <button class="size-option" data-size="XL" id="sizeXL">XL</button>
+            <button class="size-option sold-out" data-size="XXL" disabled>
+              <span class="size-label">XXL</span>
+              <span class="sold-out-badge">Sold Out</span>
+            </button>
+          </div>
+          <div class="size-guide-link">
+            <a href="#accordion-size" class="text-link">Size Guide</a>
+          </div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="cta-section">
+          <button class="btn btn-primary" onclick="processOrder(59)" id="btnPrimary">
+            Get It Now - $59
+            <span class="btn-subtitle">Ships within 24 hours</span>
+          </button>
+          <button class="btn btn-secondary" onclick="showOrderBumpPopup()" id="btnSecondary">
+            Lock In Pre-Order - $19
+            <span class="btn-subtitle">Ships Dec 15 - Save $40</span>
+          </button>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges">
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M16 3H1v13h15V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 8h3.5l2.5 3v5h-6V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.5" cy="18.5" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="18.5" cy="18.5" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            Free Shipping
+          </div>
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16m-6-6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            30-Day Returns
+          </div>
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6v5.5c0 5.5 3.5 10.6 8 12 4.5-1.4 8-6.5 8-12V6l-8-4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Secure Checkout
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Worn by Favorites -->
+  <section class="worn-by-favorites">
+    <h3 class="worn-by-title">Worn by Your Favorites</h3>
+    <div class="influencer-bar">
+      <div class="influencer-card">
+        <img src="images/worn-by-favorites/alix-earle.webp" alt="Alix Earle" class="influencer-avatar" onerror="this.style.display='none'">
+        <div class="influencer-info">
+          <span class="influencer-name">Alix Earle</span>
+          <span class="influencer-handle">@alixearle</span>
+        </div>
+      </div>
+      <div class="influencer-card">
+        <img src="images/worn-by-favorites/monet-mcmichael.webp" alt="Monet McMichael" class="influencer-avatar" onerror="this.style.display='none'">
+        <div class="influencer-info">
+          <span class="influencer-name">Monet McMichael</span>
+          <span class="influencer-handle">@monetmcmichael</span>
+        </div>
+      </div>
+      <div class="influencer-card">
+        <img src="images/worn-by-favorites/alex-cooper.webp" alt="Alex Cooper" class="influencer-avatar" onerror="this.style.display='none'">
+        <div class="influencer-info">
+          <span class="influencer-name">Alex Cooper</span>
+          <span class="influencer-handle">@alexandracooper</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container">
+      <h2 class="section-title">What Everyone's Saying</h2>
+      <div class="testimonials-grid" id="testimonialsGrid">
+        <!-- Testimonials will be injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Accordions -->
+  <section class="accordion-section">
+    <div class="container">
+      <div class="accordion" id="accordion-desc">
+        <button class="accordion-header" onclick="toggleAccordion('accordion-desc')">
+          <span>Description</span>
+          <span class="accordion-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-body">Introducing the Reilly Dress - your new go-to for unforgettable nights out. This stunning port burgundy mini dress features exquisite crystal and jewel embellishments along the neckline and delicate straps, creating an eye-catching focal point that catches the light with every move.
+
+Crafted from a luxurious blend of 85% polyester and 15% rayon, the Reilly Dress offers a flattering silhouette that hugs your curves in all the right places while remaining comfortable enough to dance the night away.
+
+Originally retailing for $485 from luxury brand Retrofete, we're bringing you this showstopping piece at an incredible price.</div>
+        </div>
+      </div>
+
+      <div class="accordion" id="accordion-size">
+        <button class="accordion-header" onclick="toggleAccordion('accordion-size')">
+          <span>Size Guide</span>
+          <span class="accordion-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-body">XS: Bust 30-32" | Waist 23-25" | Hips 33-35"
+S: Bust 32-34" | Waist 25-27" | Hips 35-37"
+M: Bust 34-36" | Waist 27-29" | Hips 37-39"
+L: Bust 36-38" | Waist 29-31" | Hips 39-41"
+XL: Bust 38-40" | Waist 31-33" | Hips 41-43"
+
+Model is 5'10" and wears size Small
+True to size fit with slight stretch
+If between sizes, we recommend sizing up</div>
+        </div>
+      </div>
+
+      <div class="accordion" id="accordion-shipping">
+        <button class="accordion-header" onclick="toggleAccordion('accordion-shipping')">
+          <span>Shipping</span>
+          <span class="accordion-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-body">Standard Shipping: 5-7 business days
+Orders ship within 1-2 business days
+Free shipping on all orders over $50
+Tracking emailed once shipped
+Pre-orders ship Dec 15</div>
+        </div>
+      </div>
+
+      <div class="accordion" id="accordion-returns">
+        <button class="accordion-header" onclick="toggleAccordion('accordion-returns')">
+          <span>Returns</span>
+          <span class="accordion-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-body">30-day easy returns on all full-price items
+Items must be unworn with tags attached
+Free returns - prepaid label provided
+Refunds processed within 5-7 business days
+Pre-order items are final sale</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#accordion-shipping">Shipping</a>
+      <a href="#accordion-returns">Returns</a>
+      <a href="mailto:support@reillydress.com">Contact</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">&copy; 2024 Reilly Dress. All rights reserved.</p>
+  </footer>
+
+  <!-- FOMO Notification -->
+  <div class="fomo-notification" id="fomoNotification">
+    Size XL just sold out!
+  </div>
+
+  <!-- Order Bump Popup -->
+  <div class="popup-overlay" id="orderBumpPopup">
+    <div class="popup-content">
+      <button class="popup-close" onclick="closePopup()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <img src="images/product/product-02.jpeg" alt="Matching Accessories" class="popup-image">
+
+      <p class="popup-hook">okay but this combo though</p>
+
+      <div class="popup-review">
+        <span style="color: var(--color-primary);">&#9733;&#9733;&#9733;&#9733;&#9733;</span> "got both and im literally obsessed" - emma, 19
+      </div>
+
+      <p class="popup-social">2,847 people styled it this way</p>
+
+      <p class="popup-price">just $10 more (trust me)</p>
+
+      <button class="popup-btn-accept" onclick="acceptBump()">add both</button>
+      <button class="popup-btn-decline" onclick="declineBump()">just the dress</button>
+    </div>
+  </div>
+
+  <script>
+    // Testimonials data
+    const testimonials = [
+      { name: "emma", platform: "tiktok", rating: 5, text: "omg the crystals on this dress?? SO pretty and the burgundy is literally perfect for holiday parties. obsessed" },
+      { name: "sophia", platform: "instagram", rating: 5, text: "The way this dress photographs is absolutely stunning. The port color is so rich and the crystal detailing catches the light beautifully." },
+      { name: "madison", platform: "tiktok", rating: 5, text: "the way this fits is chefs kiss!! got SO many compliments at my friends bday party lol everyone asked where i got it" },
+      { name: "olivia", platform: "trustpilot", rating: 5, text: "Excellent quality dress for the price. The embellishments are securely attached and the fabric feels luxurious. Would highly recommend this purchase." },
+      { name: "ava", platform: "tiktok", rating: 5, text: "literally cant believe this is $59??? i would pay like $200 for this easy. the crystals are so sparkly and it hugs in all the right places" },
+      { name: "isabella", platform: "facebook", rating: 5, text: "I wore this to my company's holiday gala and received so many compliments. The burgundy shade is elegant and the crystal detailing is gorgeous." },
+      { name: "mia", platform: "google", rating: 5, text: "True to size. Fast shipping. Beautiful dress." },
+      { name: "charlotte", platform: "tiktok", rating: 4, text: "obsessed with this dress but wish it was a tiny bit longer on me (im 5'9) but still SO cute and the burgundy color is everything" },
+      { name: "amelia", platform: "instagram", rating: 5, text: "This dress is a showstopper. The jewel embellishments on the neckline are exquisite and the fit is incredibly flattering. Worth every penny." },
+      { name: "harper", platform: "tiktok", rating: 5, text: "ok but why is nobody talking about how good this makes ur body look?? the port color is so flattering and i feel SO expensive in this" },
+      { name: "evelyn", platform: "facebook", rating: 5, text: "Purchased this for New Year's Eve and I'm absolutely thrilled. The quality exceeded my expectations and the crystals add such a glamorous touch." },
+      { name: "abigail", platform: "tiktok", rating: 5, text: "STOP bc this dress is actually insane. wore it to formal and literally felt like a celebrity the crystals were sparkling all night" }
+    ];
+
+    const testimonialImages = [
+      "testimonial-01.png", "testimonial-02.png", "testimonial-03.png", "testimonial-04.png",
+      "testimonial-05.png", "testimonial-06.png", "testimonial-07.png", "testimonial-08.png",
+      "testimonial-09.png", "testimonial-10.png", "testimonial-11.png", "testimonial-12.png"
+    ];
+
+    // Render testimonials
+    function renderTestimonials() {
+      const grid = document.getElementById('testimonialsGrid');
+      grid.innerHTML = testimonials.map((t, i) => `
+        <div class="testimonial-card">
+          ${testimonialImages[i] ? `<img src="images/testimonials/${testimonialImages[i]}" alt="Customer photo" class="testimonial-image" onerror="this.style.display='none'">` : ''}
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">${t.name.charAt(0).toUpperCase()}</div>
+            <div class="testimonial-meta">
+              <div class="testimonial-name">${t.name}</div>
+              <div class="testimonial-platform">${t.platform}</div>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            ${Array(5).fill().map((_, j) => `<span class="${j < t.rating ? 'star' : 'star-empty'}">&#9733;</span>`).join('')}
+          </div>
+          <p class="testimonial-text">${t.text}</p>
+        </div>
+      `).join('');
+    }
+
+    // Gallery functionality
+    const mainImage = document.getElementById('mainImage');
+    const thumbnails = document.querySelectorAll('.thumbnail');
+
+    thumbnails.forEach(thumb => {
+      thumb.addEventListener('click', () => {
+        thumbnails.forEach(t => t.classList.remove('active'));
+        thumb.classList.add('active');
+        mainImage.src = thumb.dataset.image;
+      });
+    });
+
+    // Size selector
+    const sizeOptions = document.querySelectorAll('.size-option:not(.sold-out)');
+    sizeOptions.forEach(opt => {
+      opt.addEventListener('click', () => {
+        sizeOptions.forEach(o => o.classList.remove('selected'));
+        opt.classList.add('selected');
+      });
+    });
+
+    // Accordion
+    function toggleAccordion(id) {
+      const acc = document.getElementById(id);
+      acc.classList.toggle('open');
+    }
+
+    // FOMO: XL sells out after 15 seconds
+    setTimeout(() => {
+      const xlButton = document.getElementById('sizeXL');
+      if (xlButton && !xlButton.classList.contains('sold-out')) {
+        xlButton.classList.add('sold-out');
+        xlButton.disabled = true;
+        xlButton.innerHTML = '<span class="size-label">XL</span><span class="sold-out-badge">Sold Out</span>';
+
+        const notification = document.getElementById('fomoNotification');
+        notification.classList.add('show');
+        setTimeout(() => notification.classList.remove('show'), 3000);
+      }
+    }, 15000);
+
+    // Order Processing
+    async function processOrder(amount) {
+      const btn = amount === 59 ? document.getElementById('btnPrimary') : document.getElementById('btnSecondary');
+      btn.classList.add('loading');
+
+      try {
+        const response = await fetch('/netlify/functions/buy-now', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ amountUSD: amount })
+        });
+
+        const data = await response.json();
+
+        if (data.success && data.exchangeUrl) {
+          window.location.href = data.exchangeUrl;
+        } else {
+          alert('Something went wrong. Please try again.');
+          btn.classList.remove('loading');
+        }
+      } catch (error) {
+        console.error('Error:', error);
+        alert('Something went wrong. Please try again.');
+        btn.classList.remove('loading');
+      }
+    }
+
+    // Order Bump Popup
+    function showOrderBumpPopup() {
+      document.getElementById('orderBumpPopup').classList.add('show');
+    }
+
+    function closePopup() {
+      document.getElementById('orderBumpPopup').classList.remove('show');
+    }
+
+    function acceptBump() {
+      closePopup();
+      processOrder(29); // $19 + $10 bump
+    }
+
+    function declineBump() {
+      closePopup();
+      processOrder(19);
+    }
+
+    // Initialize
+    renderTestimonials();
+  </script>
+</body>
+</html>

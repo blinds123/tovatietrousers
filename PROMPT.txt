@@ -1,0 +1,31 @@
+COPY AND PASTE THIS PROMPT INTO CLAUDE CODE:
+================================================
+
+deploy landing page for "[YOUR PRODUCT NAME]"
+
+competition url: [PASTE COMPETITOR URL HERE]
+site name: [yourproductname]
+
+
+EXAMPLE:
+========
+
+deploy landing page for "Gaia Dress"
+
+competition url: https://fenityfashion.com/products/gaia-dress
+site name: gaiadress
+
+
+OPTIONAL - ADD THESE IF YOU WANT TO CUSTOMIZE:
+==============================================
+
+prices:
+- main price: $59
+- original price: $129
+- pre-order price: $19
+- order bump: $10
+
+sizes: XXS,XS,S,M,L,XL,XXL
+sold out sizes: XS,XXL
+fomo size: XL (sells out after 15 seconds)
+badge text: "Trending Now"

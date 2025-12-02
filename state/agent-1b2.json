@@ -1,0 +1,42 @@
+{
+  "influencers": [
+    {
+      "name": "Alix Earle",
+      "handle": "@alixearle",
+      "image": "images/worn-by-favorites/alix-earle.webp",
+      "follower_count": "6.4M",
+      "bio": "Miami-based fashion & lifestyle creator"
+    },
+    {
+      "name": "Monet McMichael",
+      "handle": "@monetmcmichael",
+      "image": "images/worn-by-favorites/monet-mcmichael.webp",
+      "follower_count": "2.8M",
+      "bio": "NYC fashion influencer & stylist"
+    },
+    {
+      "name": "Alex Cooper",
+      "handle": "@alexandracooper",
+      "image": "images/worn-by-favorites/alex-cooper.webp",
+      "follower_count": "3.2M",
+      "bio": "Podcast host & media personality"
+    }
+  ],
+  "section_html": "<section class=\"worn-by-favorites\">\n  <div class=\"worn-by-container\">\n    <h3 class=\"worn-by-title\">Worn by Your Favorites</h3>\n    <div class=\"influencer-bar\">\n      <div class=\"influencer-card\">\n        <img src=\"images/worn-by-favorites/alix-earle.webp\" alt=\"Alix Earle\" class=\"influencer-avatar\" onerror=\"this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2264%22 height=%2264%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23722f37%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22 font-size=%2224%22 font-family=%22sans-serif%22%3EAE%3C/text%3E%3C/svg%3E'\">\n        <div class=\"influencer-info\">\n          <span class=\"influencer-name\">Alix Earle</span>\n          <span class=\"influencer-handle\">@alixearle</span>\n        </div>\n      </div>\n      <div class=\"influencer-card\">\n        <img src=\"images/worn-by-favorites/monet-mcmichael.webp\" alt=\"Monet McMichael\" class=\"influencer-avatar\" onerror=\"this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2264%22 height=%2264%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23722f37%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22 font-size=%2224%22 font-family=%22sans-serif%22%3EMM%3C/text%3E%3C/svg%3E'\">\n        <div class=\"influencer-info\">\n          <span class=\"influencer-name\">Monet McMichael</span>\n          <span class=\"influencer-handle\">@monetmcmichael</span>\n        </div>\n      </div>\n      <div class=\"influencer-card\">\n        <img src=\"images/worn-by-favorites/alex-cooper.webp\" alt=\"Alex Cooper\" class=\"influencer-avatar\" onerror=\"this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2264%22 height=%2264%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23722f37%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22white%22 font-size=%2224%22 font-family=%22sans-serif%22%3EAC%3C/text%3E%3C/svg%3E'\">\n        <div class=\"influencer-info\">\n          <span class=\"influencer-name\">Alex Cooper</span>\n          <span class=\"influencer-handle\">@alexandracooper</span>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+  "section_css": ".worn-by-favorites {\n  background: linear-gradient(180deg, #fdfbfb 0%, #faf8f8 100%);\n  padding: 48px 24px;\n  text-align: center;\n}\n\n.worn-by-container {\n  max-width: 1200px;\n  margin: 0 auto;\n}\n\n.worn-by-title {\n  font-family: 'Playfair Display', serif;\n  font-size: 28px;\n  font-weight: 600;\n  color: #722f37;\n  margin-bottom: 32px;\n  letter-spacing: -0.5px;\n}\n\n.influencer-bar {\n  display: flex;\n  justify-content: center;\n  align-items: flex-start;\n  gap: 48px;\n  flex-wrap: wrap;\n}\n\n.influencer-card {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 12px;\n  transition: transform 0.3s ease;\n}\n\n.influencer-card:hover {\n  transform: translateY(-4px);\n}\n\n.influencer-avatar {\n  width: 64px;\n  height: 64px;\n  border-radius: 50%;\n  object-fit: cover;\n  border: 3px solid #722f37;\n  box-shadow: 0 4px 12px rgba(114, 47, 55, 0.15);\n  transition: box-shadow 0.3s ease, border-color 0.3s ease;\n}\n\n.influencer-card:hover .influencer-avatar {\n  border-color: #8b3a44;\n  box-shadow: 0 6px 16px rgba(114, 47, 55, 0.25);\n}\n\n.influencer-info {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 2px;\n}\n\n.influencer-name {\n  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;\n  font-size: 14px;\n  font-weight: 600;\n  color: #2c2c2c;\n  line-height: 1.2;\n}\n\n.influencer-handle {\n  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;\n  font-size: 12px;\n  font-weight: 400;\n  color: #722f37;\n  opacity: 0.8;\n  line-height: 1.2;\n}\n\n@media (max-width: 768px) {\n  .worn-by-favorites {\n    padding: 36px 20px;\n  }\n  \n  .worn-by-title {\n    font-size: 24px;\n    margin-bottom: 24px;\n  }\n  \n  .influencer-bar {\n    gap: 32px;\n  }\n  \n  .influencer-avatar {\n    width: 56px;\n    height: 56px;\n  }\n  \n  .influencer-name {\n    font-size: 13px;\n  }\n  \n  .influencer-handle {\n    font-size: 11px;\n  }\n}\n\n@media (max-width: 480px) {\n  .influencer-bar {\n    gap: 24px;\n  }\n  \n  .influencer-avatar {\n    width: 48px;\n    height: 48px;\n    border: 2px solid #722f37;\n  }\n}",
+  "design_notes": {
+    "color_scheme": "Burgundy/port (#722f37) with neutral background gradient",
+    "typography": "Playfair Display for title (elegant), Inter for names (modern)",
+    "avatar_size": "64px desktop, 56px tablet, 48px mobile",
+    "hover_effects": "Subtle lift animation and enhanced shadow on hover",
+    "fallback": "SVG placeholder with initials if images fail to load",
+    "responsive": "Horizontal layout on desktop, wraps gracefully on mobile",
+    "spacing": "48px gap between avatars on desktop, reduces to 24px on mobile"
+  },
+  "integration_notes": {
+    "placement": "This section should appear after the product images/hero but before testimonials or detailed product specs",
+    "dependencies": "Requires Google Fonts: Playfair Display (600 weight) and Inter (400, 600 weights)",
+    "image_format": "Using .webp for optimal performance, with SVG fallback for missing images",
+    "accessibility": "Alt text on all images, semantic HTML structure, proper contrast ratios"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "product_images": [
+    "product-01.jpeg",
+    "product-02.jpeg",
+    "product-03.jpeg",
+    "product-04.jpeg"
+  ],
+  "testimonial_images": [
+    "testimonial-01.png",
+    "testimonial-02.png",
+    "testimonial-03.png",
+    "testimonial-04.png",
+    "testimonial-05.png",
+    "testimonial-06.png",
+    "testimonial-07.png",
+    "testimonial-08.png",
+    "testimonial-09.png",
+    "testimonial-10.png",
+    "testimonial-11.png",
+    "testimonial-12.png",
+    "testimonial-13.png",
+    "testimonial-14.png",
+    "testimonial-15.png",
+    "testimonial-16.png",
+    "testimonial-17.png",
+    "testimonial-18.png"
+  ],
+  "gallery_html": "<div class=\"gallery\">\n  <div class=\"main-image\">\n    <img src=\"images/product/product-01.jpeg\" alt=\"Reilly Red Dress - Main View\" id=\"mainImage\" loading=\"eager\">\n  </div>\n  <div class=\"thumbnail-slider\">\n    <button class=\"slider-nav prev\" aria-label=\"Previous image\">&lt;</button>\n    <div class=\"thumbnails\">\n      <button class=\"thumbnail active\" data-image=\"images/product/product-01.jpeg\" aria-label=\"View image 1\">\n        <img src=\"images/product/product-01.jpeg\" alt=\"Reilly Red Dress - View 1\" loading=\"lazy\">\n      </button>\n      <button class=\"thumbnail\" data-image=\"images/product/product-02.jpeg\" aria-label=\"View image 2\">\n        <img src=\"images/product/product-02.jpeg\" alt=\"Reilly Red Dress - View 2\" loading=\"lazy\">\n      </button>\n      <button class=\"thumbnail\" data-image=\"images/product/product-03.jpeg\" aria-label=\"View image 3\">\n        <img src=\"images/product/product-03.jpeg\" alt=\"Reilly Red Dress - View 3\" loading=\"lazy\">\n      </button>\n      <button class=\"thumbnail\" data-image=\"images/product/product-04.jpeg\" aria-label=\"View image 4\">\n        <img src=\"images/product/product-04.jpeg\" alt=\"Reilly Red Dress - View 4\" loading=\"lazy\">\n      </button>\n    </div>\n    <button class=\"slider-nav next\" aria-label=\"Next image\">&gt;</button>\n  </div>\n</div>",
+  "size_selector_html": "<div class=\"size-selector\">\n  <h3>Select Size</h3>\n  <div class=\"size-options\">\n    <button class=\"size-option sold-out\" data-size=\"XXS\" disabled>\n      <span class=\"size-label\">XXS</span>\n      <span class=\"sold-out-badge\">Sold Out</span>\n    </button>\n    <button class=\"size-option sold-out\" data-size=\"XS\" disabled>\n      <span class=\"size-label\">XS</span>\n      <span class=\"sold-out-badge\">Sold Out</span>\n    </button>\n    <button class=\"size-option\" data-size=\"S\">\n      <span class=\"size-label\">S</span>\n    </button>\n    <button class=\"size-option\" data-size=\"M\">\n      <span class=\"size-label\">M</span>\n    </button>\n    <button class=\"size-option\" data-size=\"L\">\n      <span class=\"size-label\">L</span>\n    </button>\n    <button class=\"size-option\" data-size=\"XL\" id=\"sizeXL\">\n      <span class=\"size-label\">XL</span>\n      <span class=\"fomo-indicator\" style=\"display:none;\">Only 2 left!</span>\n    </button>\n    <button class=\"size-option sold-out\" data-size=\"XXL\" disabled>\n      <span class=\"size-label\">XXL</span>\n      <span class=\"sold-out-badge\">Sold Out</span>\n    </button>\n  </div>\n  <div class=\"size-guide-link\">\n    <a href=\"#size-guide\" class=\"text-link\">Size Guide</a>\n  </div>\n</div>"
+}

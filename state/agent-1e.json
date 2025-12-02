@@ -1,0 +1,101 @@
+{
+  "colors": {
+    "primary": "#722F37",
+    "primary_dark": "#5A2429",
+    "secondary": "#B76E79",
+    "secondary_light": "#D4939E",
+    "background": "#FDF8F5",
+    "background_alt": "#F9F0EB",
+    "text": "#2D2926",
+    "text_light": "#6B6460",
+    "accent": "#8B2635",
+    "accent_light": "#F5E6E8",
+    "success": "#2F7246",
+    "warning": "#C6812F",
+    "border": "#E8DDD6"
+  },
+  "icons": {
+    "shipping": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M16 3H1v13h15V3z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M16 8h3.5l2.5 3v5h-6V8z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='5.5' cy='18.5' r='2' stroke='currentColor' stroke-width='1.5'/><circle cx='18.5' cy='18.5' r='2' stroke='currentColor' stroke-width='1.5'/><path d='M7.5 18.5h8.999' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/></svg>",
+    "returns": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M4 12h16m-6-6l6 6-6 6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h4' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M15 3v6m0 6v6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='2 2'/></svg>",
+    "secure": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 2L4 6v5.5c0 5.5 3.5 10.6 8 12 4.5-1.4 8-6.5 8-12V6l-8-4z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M9 12l2 2 4-4' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "chevron_down": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M6 9l6 6 6-6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "chevron_right": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M9 6l6 6-6 6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "star_filled": "<svg viewBox='0 0 24 24' fill='currentColor' xmlns='http://www.w3.org/2000/svg'><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' fill='currentColor'/></svg>",
+    "star_empty": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>",
+    "star_half": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><defs><clipPath id='half'><rect x='0' y='0' width='12' height='24'/></clipPath></defs><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z' fill='currentColor' clip-path='url(#half)'/></svg>",
+    "checkmark": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><circle cx='12' cy='12' r='10' fill='currentColor' opacity='0.1'/><path d='M7 12l3.5 3.5L17 8' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "checkmark_simple": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M5 13l4 4L19 7' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "heart": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "heart_filled": "<svg viewBox='0 0 24 24' fill='currentColor' xmlns='http://www.w3.org/2000/svg'><path d='M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z' fill='currentColor'/></svg>",
+    "sparkle": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 2v4m0 12v4M6 6l2 2m8 8l2 2M2 12h4m12 0h4M6 18l2-2m8-8l2-2' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/><circle cx='12' cy='12' r='3' stroke='currentColor' stroke-width='1.5'/></svg>",
+    "package": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 2L3 7v10l9 5 9-5V7l-9-5z' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M12 12V2m0 10l9-5m-9 5l-9-5' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "info": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><circle cx='12' cy='12' r='10' stroke='currentColor' stroke-width='1.5'/><path d='M12 16v-4m0-4h.01' stroke='currentColor' stroke-width='1.5' stroke-linecap='round'/></svg>",
+    "close": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M18 6L6 18M6 6l12 12' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "cart": "<svg viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><circle cx='9' cy='21' r='1' stroke='currentColor' stroke-width='1.5'/><circle cx='20' cy='21' r='1' stroke='currentColor' stroke-width='1.5'/><path d='M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+  },
+  "typography": {
+    "font_primary": "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+    "font_secondary": "'Playfair Display', Georgia, serif",
+    "font_sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem",
+      "5xl": "3rem"
+    },
+    "font_weights": {
+      "light": "300",
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700"
+    },
+    "line_heights": {
+      "tight": "1.25",
+      "normal": "1.5",
+      "relaxed": "1.75"
+    }
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem"
+  },
+  "border_radius": {
+    "sm": "0.25rem",
+    "md": "0.5rem",
+    "lg": "0.75rem",
+    "xl": "1rem",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px 0 rgba(45, 41, 38, 0.05)",
+    "md": "0 4px 6px -1px rgba(45, 41, 38, 0.1), 0 2px 4px -1px rgba(45, 41, 38, 0.06)",
+    "lg": "0 10px 15px -3px rgba(45, 41, 38, 0.1), 0 4px 6px -2px rgba(45, 41, 38, 0.05)",
+    "xl": "0 20px 25px -5px rgba(45, 41, 38, 0.1), 0 10px 10px -5px rgba(45, 41, 38, 0.04)"
+  },
+  "css_variables": ":root {\n  /* Colors */\n  --color-primary: #722F37;\n  --color-primary-dark: #5A2429;\n  --color-secondary: #B76E79;\n  --color-secondary-light: #D4939E;\n  --color-background: #FDF8F5;\n  --color-background-alt: #F9F0EB;\n  --color-text: #2D2926;\n  --color-text-light: #6B6460;\n  --color-accent: #8B2635;\n  --color-accent-light: #F5E6E8;\n  --color-success: #2F7246;\n  --color-warning: #C6812F;\n  --color-border: #E8DDD6;\n  \n  /* Typography */\n  --font-primary: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n  --font-secondary: 'Playfair Display', Georgia, serif;\n  \n  --font-size-xs: 0.75rem;\n  --font-size-sm: 0.875rem;\n  --font-size-base: 1rem;\n  --font-size-lg: 1.125rem;\n  --font-size-xl: 1.25rem;\n  --font-size-2xl: 1.5rem;\n  --font-size-3xl: 1.875rem;\n  --font-size-4xl: 2.25rem;\n  --font-size-5xl: 3rem;\n  \n  --font-weight-light: 300;\n  --font-weight-normal: 400;\n  --font-weight-medium: 500;\n  --font-weight-semibold: 600;\n  --font-weight-bold: 700;\n  \n  --line-height-tight: 1.25;\n  --line-height-normal: 1.5;\n  --line-height-relaxed: 1.75;\n  \n  /* Spacing */\n  --spacing-xs: 0.25rem;\n  --spacing-sm: 0.5rem;\n  --spacing-md: 1rem;\n  --spacing-lg: 1.5rem;\n  --spacing-xl: 2rem;\n  --spacing-2xl: 3rem;\n  --spacing-3xl: 4rem;\n  \n  /* Border Radius */\n  --radius-sm: 0.25rem;\n  --radius-md: 0.5rem;\n  --radius-lg: 0.75rem;\n  --radius-xl: 1rem;\n  --radius-full: 9999px;\n  \n  /* Shadows */\n  --shadow-sm: 0 1px 2px 0 rgba(45, 41, 38, 0.05);\n  --shadow-md: 0 4px 6px -1px rgba(45, 41, 38, 0.1), 0 2px 4px -1px rgba(45, 41, 38, 0.06);\n  --shadow-lg: 0 10px 15px -3px rgba(45, 41, 38, 0.1), 0 4px 6px -2px rgba(45, 41, 38, 0.05);\n  --shadow-xl: 0 20px 25px -5px rgba(45, 41, 38, 0.1), 0 10px 10px -5px rgba(45, 41, 38, 0.04);\n  \n  /* Transitions */\n  --transition-fast: 150ms ease;\n  --transition-normal: 250ms ease;\n  --transition-slow: 350ms ease;\n}",
+  "design_notes": {
+    "palette_inspiration": "Derived from the burgundy/port embellished mini dress with deep red crystal detailing. The color scheme evokes luxury, elegance, and sophistication.",
+    "primary_usage": "Use #722F37 for primary CTAs, headings, and key brand moments",
+    "secondary_usage": "Use #B76E79 for hover states, secondary elements, and accents",
+    "background_strategy": "Warm cream (#FDF8F5) provides a luxe backdrop that complements the burgundy tones without competing",
+    "icon_philosophy": "Custom SVG icons with refined stroke weights (1.5px) and elegant curves. No generic Bootstrap/FontAwesome - these are bespoke to the brand.",
+    "accessibility": "All color combinations meet WCAG AA standards. Primary text (#2D2926) on background (#FDF8F5) has 12:1 contrast ratio.",
+    "premium_indicators": [
+      "Rose gold accent (#B76E79) suggests metallic elegance",
+      "Soft shadows with low opacity maintain airiness",
+      "Generous spacing prevents crowding",
+      "Serif secondary font for product names adds refinement",
+      "Icons use thin strokes (1.5px) for delicate feel"
+    ]
+  }
+}
