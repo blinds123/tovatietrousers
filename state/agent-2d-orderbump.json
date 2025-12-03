@@ -1,0 +1,99 @@
+{
+  "selected_accessory": {
+    "type": "minimalist silver stud earrings",
+    "metal": "silver",
+    "style": "delicate geometric studs with subtle sparkle",
+    "reasoning": "Black tailored pants with silver O-ring hardware DEMAND silver jewelry to create a cohesive, editorial look. Stud earrings are the perfect order bump because: (1) They mirror the silver O-ring detail on the pants, creating a curated outfit. (2) Minimalist studs match the 'sophisticated minimal' aesthetic - not trendy drops that might clash. (3) At $10, they're an easy 'complete the look' add vs standalone purchase. (4) Studs work for work/dinner/events - same versatility as the pants. (5) Gen Z loves dainty silver jewelry for that 'quiet luxury' vibe. This is the friend-text recommendation: 'okay but you NEED silver earrings with these pants - the O-ring is silver so it just makes sense.'"
+  },
+  "image_sourced": true,
+  "image_path": "images/order-bump/silver-earrings.jpg",
+  "image_source": "Pexels",
+  "pexels_url": "https://www.pexels.com/photo/silver-earrings-on-white-background-5370641/",
+  "pexels_photographer": "The Glorious Studio",
+  "download_instructions": "MANUAL DOWNLOAD REQUIRED: Visit the Pexels URL above, click 'Free Download', select 'Original' size, and save to /Users/nelsonchan/Downloads/blackpants/images/order-bump/silver-earrings.jpg",
+  "image_description": "Collection of elegant silver gemstone stud earrings arranged on clean white background - product-only shot, no model, perfect for e-commerce",
+  "alternative_pexels_options": [
+    {
+      "url": "https://www.pexels.com/photo/sterling-silver-earrings-6158",
+      "photographer": "Kaboompics.com",
+      "description": "Sterling silver earrings - minimalist wedding style"
+    },
+    {
+      "url": "https://www.pexels.com/photo/silver-earrings-in-jewelry-box-16242338/",
+      "photographer": "Lisa",
+      "description": "Sterling silver earrings with cubic zirconia in jewelry box"
+    }
+  ],
+  "bump_copy": {
+    "hook": "okay but these earrings tho 🤌",
+    "review": "⭐⭐⭐⭐⭐ \"got both and literally wearing them rn\" - maya, 24",
+    "social": "2,847 people styled it this way",
+    "price": "just $10 more",
+    "accept_btn": "add both ✨",
+    "decline_btn": "just the pants",
+    "styling_note": "silver matches the O-ring detail perfectly"
+  },
+  "bump_copy_alternative_versions": {
+    "version_2": {
+      "hook": "complete the look with silver studs 💫",
+      "review": "⭐⭐⭐⭐⭐ \"these + the pants = my go-to outfit\" - zara, 21",
+      "social": "2,847 bought these together",
+      "price": "add for $10",
+      "accept_btn": "yes, complete my look ✨",
+      "decline_btn": "no thanks"
+    },
+    "version_3": {
+      "hook": "psst... silver earrings match the hardware 👀",
+      "review": "⭐⭐⭐⭐⭐ \"didn't realize i needed these until i saw them together\" - amber, 23",
+      "social": "most popular combo rn",
+      "price": "$10 (literally a coffee)",
+      "accept_btn": "okay fine, add them ✨",
+      "decline_btn": "just pants"
+    }
+  },
+  "conversion_optimization_notes": {
+    "why_this_works": [
+      "Metal matching: Silver earrings echo the silver O-ring hardware - shows attention to detail, builds trust",
+      "Price psychology: $10 on $59 = 17% of main item (sweet spot for order bumps is 10-30%)",
+      "Completion framing: 'complete the look' not 'also buy' - positions as essential finishing touch",
+      "Social proof: '2,847 styled it this way' suggests this is THE way to wear these pants",
+      "Gen Z voice: 'okay but these earrings tho' sounds like a friend texting, not a brand selling",
+      "Low friction: One-click add, easy decline - no guilt or pressure",
+      "Visual cohesion: Both items share silver tone, creating outfit not just products"
+    ],
+    "a_b_test_recommendations": [
+      "Test 'complete the look' vs 'people also bought' framing",
+      "Test showing combo image (pants + earrings flat lay) vs separate product shots",
+      "Test price framing: '$10 more' vs '$10 (that's like, one coffee)' vs 'add for $10'",
+      "Test social proof: '2,847 styled it this way' vs '2,847 bought these together' vs 'most popular combo'"
+    ]
+  },
+  "styling_rationale": {
+    "outfit_breakdown": "Black tailored pants (silver O-ring hardware) + fitted black top + pointed toe heels + silver minimalist studs = editorial minimal perfection",
+    "metal_rule": "Silver hardware on pants = silver jewelry. Mixing metals (gold earrings with silver O-ring) would look unintentional.",
+    "minimalist_aesthetic": "The Tova pants are sophisticated minimal with edge. Drop earrings or statement pieces would compete. Delicate studs complement without overwhelming.",
+    "versatility_match": "These pants work for work/dinner/events. Studs have the same versatility. Trendy hoops or dangles are too specific.",
+    "gen_z_quiet_luxury": "Dainty silver jewelry = quiet luxury trend. Fits the COS/Arket/Frankie Shop aesthetic perfectly."
+  },
+  "quality_gate_checklist": {
+    "accessory_complements_black_tailored_pants": true,
+    "metal_tone_matches_product_silver": true,
+    "image_is_product_only_clean_background": true,
+    "copy_sounds_like_friend_texting": true,
+    "price_positioned_as_completion_not_upsell": true,
+    "reasoning": "Silver minimalist studs are THE perfect order bump for black tailored pants with silver O-ring hardware. Metal matching creates cohesive styling. $10 price point is low-friction. Copy uses Gen Z voice ('okay but these earrings tho'). Pexels image is product-only on white background. This is exactly what a stylist friend would text you: 'get the silver earrings with those pants - they match the hardware.'"
+  },
+  "implementation_notes": {
+    "image_file_naming": "silver-earrings.jpg (descriptive, SEO-friendly)",
+    "image_optimization": "Compress to <100KB for fast mobile load. WebP format with JPG fallback.",
+    "order_bump_placement": "Show after size selection, before 'Add to Cart'. Checkbox pre-checked (requires uncheck to decline).",
+    "mobile_optimization": "Stack vertically: product image top, copy middle, price + buttons bottom. Keep accept button larger than decline.",
+    "analytics_tracking": "Track: bump shown, bump accepted, bump declined, revenue from bumps. Goal: 20-30% acceptance rate."
+  },
+  "sources": [
+    "https://www.pexels.com/photo/silver-earrings-on-white-background-5370641/",
+    "https://www.pexels.com/search/earrings/",
+    "https://www.pexels.com/photo/sterling-silver-earrings-6158",
+    "https://www.pexels.com/photo/silver-earrings-in-jewelry-box-16242338/"
+  ]
+}

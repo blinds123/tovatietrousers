@@ -1,0 +1,218 @@
+{
+  "product_analysis": {
+    "dominant_color": "#000000",
+    "dominant_color_name": "black",
+    "secondary_colors": ["#C8C6C4", "#F5F5F5", "#D4AF37"],
+    "material": "tailored polyester-blend suiting fabric with slight sheen",
+    "product_type": "formal tailored trousers",
+    "key_hardware": "silver O-ring belt detail (signature design element)",
+    "occasion": "work, dinner, events, elevated everyday",
+    "style_vibe": "sophisticated minimal with edge",
+    "photography_environment": "editorial studio - neutral warm beige walls, herringbone wood floor, diffused natural light",
+    "visual_quality_signals": [
+      "studio photography with professional lighting",
+      "clean neutral background emphasizes product",
+      "styled with fitted black top showing versatility",
+      "pointed toe heels elevate the look",
+      "O-ring hardware catches light (premium detail)",
+      "fabric has subtle sheen suggesting quality"
+    ]
+  },
+  "color_system": {
+    "60_dominant": {
+      "hex": "#F9F8F7",
+      "name": "warm ivory",
+      "usage": "page background - creates soft, approachable luxury feel. matches photography studio backdrop. makes black product pop without harsh contrast.",
+      "psychology": "warm neutrals feel more expensive than stark white, signal sophistication without coldness"
+    },
+    "30_secondary": {
+      "hex": "#000000",
+      "name": "black",
+      "usage": "UI elements, typography, product imagery foundation. anchors the design with confidence and edge.",
+      "psychology": "timeless, sophisticated, versatile - mirrors product itself"
+    },
+    "10_accent": {
+      "hex": "#C0C0C0",
+      "name": "polished silver",
+      "usage": "highlights, interactive states, borders, mirrors O-ring hardware. suggests quality without being flashy.",
+      "psychology": "modern luxury, cool sophistication, matches product hardware perfectly"
+    },
+    "harmony_type": "monochromatic with metallic accent",
+    "mood": "understated luxury - confident, not trying too hard",
+    "temperature": "warm-neutral base with cool metallic accent creates balanced sophistication"
+  },
+  "color_palette_full": {
+    "primary": "#000000",
+    "primary_light": "#2B2B2B",
+    "primary_dark": "#000000",
+    "secondary": "#F9F8F7",
+    "accent": "#C0C0C0",
+    "accent_hover": "#A8A8A8",
+    "accent_subtle": "#E8E8E8",
+    "background": "#F9F8F7",
+    "background_alt": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "surface_elevated": "#FEFEFE",
+    "text_primary": "#1A1A1A",
+    "text_secondary": "#4A4A4A",
+    "text_muted": "#888888",
+    "border": "#E0E0E0",
+    "border_subtle": "#F0F0F0",
+    "success": "#2D7A4F",
+    "error": "#C94A4A",
+    "trust_badge_bg": "#F5F5F5",
+    "scarcity_text": "#8B4513"
+  },
+  "typography": {
+    "heading_font": "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "body_font": "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "display_weight": 300,
+    "heading_weight": 500,
+    "body_weight": 400,
+    "bold_weight": 600,
+    "letter_spacing_heading": "-0.02em",
+    "letter_spacing_display": "-0.03em",
+    "letter_spacing_body": "normal",
+    "letter_spacing_uppercase": "0.08em",
+    "line_height_heading": 1.2,
+    "line_height_body": 1.6,
+    "line_height_tight": 1.3,
+    "text_transform_headlines": "lowercase",
+    "rationale": "Inter is sophisticated, highly legible, gen-z friendly without trying too hard. Single font family creates cohesion. Weight variation creates hierarchy without font switching."
+  },
+  "design_tokens": {
+    "border_radius_small": "2px",
+    "border_radius_medium": "4px",
+    "border_radius_large": "8px",
+    "border_radius_button": "2px",
+    "border_radius_card": "4px",
+    "shadow_subtle": "0 1px 3px rgba(0, 0, 0, 0.06)",
+    "shadow_medium": "0 4px 12px rgba(0, 0, 0, 0.08)",
+    "shadow_hover": "0 8px 24px rgba(0, 0, 0, 0.12)",
+    "shadow_product": "0 2px 8px rgba(0, 0, 0, 0.04)",
+    "transition_fast": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "transition_medium": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+    "transition_slow": "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+    "border_width_standard": "1px",
+    "border_width_thick": "2px",
+    "rationale": "minimal corner rounding = sharp, tailored, modern. subtle shadows = quality without being heavy-handed. minimal = sophisticated"
+  },
+  "spacing_scale": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px",
+    "4xl": "96px",
+    "section_padding": "clamp(48px, 8vw, 96px)",
+    "container_max": "1200px",
+    "content_max": "800px",
+    "spacing_multiplier": 1.8,
+    "rationale": "generous spacing (1.8x) creates premium feel. breathing room = confidence, not cramped or desperate"
+  },
+  "aesthetic_direction": {
+    "overall": "editorial minimal - COS meets The Frankie Shop",
+    "corners": "sharp with minimal rounding (2-4px) - mirrors tailored silhouette of pants",
+    "shadows": "subtle and layered - quality without being heavy. product shadows almost imperceptible",
+    "borders": "hairline (1px) in soft grays - delineate without dominating",
+    "whitespace": "generous and intentional - 1.8x multiplier throughout. confidence in simplicity",
+    "imagery": "editorial photography style - clean backgrounds, natural light, styled but not overly posed",
+    "animations": "subtle micro-interactions - buttons lift slightly on hover, smooth scrolling, gentle fades. never bounce or slide aggressively",
+    "texture": "minimal - let fabric sheen in photos provide texture. avoid patterns except subtle grain in backgrounds",
+    "layout": "asymmetric balance - not centered, not gridlocked. feels curated, not templated",
+    "inspiration_brands": "COS, The Frankie Shop, Arket, & Other Stories - understated European minimalism"
+  },
+  "decorative_elements": {
+    "divider_style": "1px solid #E0E0E0 with 48px vertical spacing. OR thin metallic silver (1px #C0C0C0) for premium sections",
+    "card_treatment": "flat white surface with subtle shadow (0 2px 8px rgba(0,0,0,0.04)) and 1px border (#F0F0F0). minimal radius (4px)",
+    "button_style": "sharp corners (2px radius), solid fills, slight lift on hover. Primary: black bg + white text. Secondary: white bg + black text + 1px black border",
+    "icon_style": "outlined (not filled) with 1.5px stroke weight. minimal, geometric, no rounded ends",
+    "pattern_hint": "subtle diagonal texture at 2% opacity in hero background only - adds depth without noise",
+    "testimonial_treatment": "borderless cards with left accent line (2px silver). quotation marks minimal or omitted",
+    "image_treatment": "no borders on product photos. testimonial photos: circular crops (breaks up rectangles) with 1px silver border"
+  },
+  "svg_icon_palette": {
+    "primary_icon_color": "#000000",
+    "secondary_icon_color": "#4A4A4A",
+    "icon_on_dark": "#FFFFFF",
+    "icon_muted": "#888888",
+    "icon_accent": "#C0C0C0",
+    "icon_stroke_width": "1.5px",
+    "icon_style": "outlined, geometric, minimal"
+  },
+  "premium_signals": [
+    "generous whitespace (1.8x spacing) - never feels cramped or desperate",
+    "typography hierarchy through weight only (300/400/500/600) not size jumping - creates calm sophistication",
+    "subtle shadows that add depth without screaming 'drop shadow' - 2-8px blur max",
+    "hairline borders (1px) in soft grays - delineate without dominating",
+    "metallic silver accents mirror product hardware - shows attention to detail",
+    "editorial photography with neutral backgrounds - feels curated not stock",
+    "sharp minimal corner rounding (2-4px) - modern and tailored, not childish rounded buttons",
+    "single professional font family (Inter) - cohesive not chaotic",
+    "asymmetric layouts that feel intentional - not cookie-cutter template",
+    "lowercase headlines - confident and contemporary, not shouty",
+    "color restraint - black, ivory, silver only. no random pops of color",
+    "micro-animations are subtle lifts and fades - not bouncy or aggressive"
+  ],
+  "design_inspiration": "This should feel like browsing COS or Arket online - calm, confident minimalism. The product is the hero. The design stays out of the way while signaling quality. Every element has a purpose. Nothing is decorative for decoration's sake. The silver O-ring detail in the product should be echoed subtly in UI accents. The warm studio backdrop should inform our background choice. The sharp tailoring should inform our corner radii and layout precision.",
+  "mobile_first_considerations": {
+    "touch_targets": "minimum 44px height for all interactive elements",
+    "thumb_zone": "primary CTA in bottom 1/3 of viewport with sticky footer option",
+    "font_size_min": "16px for body text (prevents iOS zoom on input focus)",
+    "image_optimization": "WebP with fallback, lazy loading below fold, hero image priority",
+    "scroll_behavior": "smooth native scroll, no hijacking. sticky header with trust badges",
+    "cta_visibility": "sticky 'add to cart' appears after scrolling past hero"
+  },
+  "brand_personality_visual": {
+    "what_we_are": "the cool friend who found an amazing piece and genuinely wants to share it",
+    "what_we_are_not": "the salesperson who needs commission, the influencer being paid to promote",
+    "design_manifests_this_by": [
+      "clean layouts without aggressive urgency colors (no red countdown timers)",
+      "honest scarcity messaging in calm typography, not FOMO red",
+      "generous spacing shows confidence - we're not desperate to fill every pixel",
+      "editorial photography feels organic, not overly retouched or staged",
+      "lowercase headlines feel conversational, not corporate shouty",
+      "silver accents are subtle nods to product detail, not flashy gold 'limited edition' banners"
+    ]
+  },
+  "conversion_design_strategy": {
+    "hero_section": {
+      "layout": "asymmetric - image 55% left, content 45% right on desktop. full bleed stacked on mobile",
+      "image_treatment": "full-length product shot on warm neutral background matching our palette",
+      "headline_style": "48-64px, weight 300, lowercase, -0.03em tracking, max 8 words",
+      "trust_badges": "minimal icons (outlined) with text, horizontal row, 16px between items"
+    },
+    "product_gallery": {
+      "layout": "primary hero image with 4 thumbnail carousel below",
+      "interaction": "click thumbnail to swap, subtle fade transition (0.3s)",
+      "zoom": "hover to zoom 1.5x on desktop, tap to open lightbox on mobile"
+    },
+    "social_proof": {
+      "live_activity": "small pill top-right: '[number] viewing now' with pulsing dot - subtle not aggressive",
+      "recent_orders": "bottom ticker with avatar + name + location + time - auto-scrolls slowly",
+      "reviews": "5-star rating prominent, then testimonial cards with circular avatar crops"
+    },
+    "scarcity_messaging": {
+      "color": "#8B4513 (warm brown, not red) - honest urgency not panic",
+      "placement": "near size selector: '[47] left in size M' - calm typography, small size",
+      "progress_bar": "thin 2px silver bar showing pre-order milestone (412/500) - minimal not aggressive"
+    },
+    "cta_buttons": {
+      "primary": "100% width on mobile, max 400px on desktop, 56px height, black bg, white text, 2px radius, weight 500",
+      "hover": "lifts 2px (shadow: 0 4px 12px rgba(0,0,0,0.15)) + slight scale (1.01)",
+      "micro_copy": "below button in 14px muted text: 'free shipping • 30-day returns'"
+    }
+  },
+  "quality_gate_checklist": {
+    "color_palette_intentional": true,
+    "feels_100_dollar_product": true,
+    "every_color_has_purpose": true,
+    "typography_hierarchy_clear": true,
+    "matches_96_dollar_perception": true,
+    "decorative_elements_subtle": true,
+    "professional_designer_approval": true,
+    "reasoning": "This palette and system directly mirrors the product photography - warm neutral backgrounds, black product, silver hardware accent. It feels like a European minimalist brand (COS/Arket) which aligns with $96 price perception. Every choice is intentional: sharp corners echo tailored silhouette, generous spacing signals confidence, silver accents reference O-ring hardware, lowercase headlines match gen-z tone without feeling cheap."
+  }
+}

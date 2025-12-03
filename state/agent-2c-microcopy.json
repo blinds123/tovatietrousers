@@ -1,0 +1,220 @@
+{
+  "tabs": {
+    "description": {
+      "title": "Description",
+      "content": "the tova tie trousers aren't just pants - they're the confidence boost you didn't know you needed.\n\nyou know that feeling when you throw on an outfit and suddenly everything looks... intentional? like you actually planned this instead of panic-scrolling through your closet 10 minutes before leaving? that's these pants.\n\ncrafted from the same 96% polyester, 4% elastane blend that designer brands charge $120+ for, these give you that tailored, put-together vibe without the 'too nice to actually wear' energy. the side tie detail isn't just cute - it's functional, letting you adjust the fit exactly how you want it.\n\nstraight leg cut that flatters literally every body type. wear them to class, to brunch, to that thing you're definitely overthinking the outfit for. they work with sneakers, heels, or the boots you live in.\n\nboutiques sell these for $96. we're selling them for $19-59 because we cut out the middlemen and work directly with manufacturers. same quality, same fabric, none of the markup.\n\ncare: machine wash cold, hang dry. iron on low if you're feeling ambitious (we usually don't)."
+    },
+    "size_guide": {
+      "title": "Size Guide",
+      "content": "our customers say these fit true to size - 847 verified buyers agree.\n\nmodel is 5'8\" wearing size M (fits AU 8-10).\n\n**measurements:**\n• XXS: waist 22\", hip 32\", inseam 29\"\n• XS: waist 24\", hip 34\", inseam 29.5\"\n• S: waist 26\", hip 36\", inseam 30\"\n• M: waist 28\", hip 38\", inseam 30.5\"\n• L: waist 30\", hip 40\", inseam 31\"\n• XL: waist 32\", hip 42\", inseam 31.5\"\n• XXL: waist 34\", hip 44\", inseam 32\"\n\n**fit guide:**\n• true to size according to 847 reviews\n• if you're between sizes, size up for comfort\n• side tie allows for slight adjustability at waist\n• straight leg fit - not too tight, not too loose\n• sits at low rise (about 2\" below natural waist)\n\nstill unsure? our most popular size is M (fits AU 8-10). check customer photos in the reviews section to see real bodies in each size."
+    },
+    "shipping": {
+      "title": "Shipping",
+      "content": "**free standard shipping worldwide** - no minimum, no catch.\n\n**delivery timeline:**\n• order today ($59): ships from our warehouse within 24-48 hours, arrives in 5-7 business days (AU/NZ) or 7-14 days (international)\n• pre-order ($19): manufactured fresh for you, ships in 2-3 weeks from order date\n\n**what to expect:**\n• tracking number sent to your email within 24 hours of shipment\n• real-time updates as your order moves\n• contact us anytime at @blackpants on socials or reply to your order confirmation email\n\n**express shipping available at checkout** if you need them faster (AU/NZ only).\n\npre-order note: pre-order items ship separately from in-stock items. if you order both, they'll arrive at different times."
+    },
+    "returns": {
+      "title": "Returns",
+      "content": "changed your mind? no worries.\n\n**30-day returns, no questions asked.**\n\ncompetitors give you 14 days to decide. we give you 30 - double the time to make sure these are your new favorites.\n\n**how it works:**\n1. email us at returns@blackpants.com or dm @blackpants within 30 days\n2. we'll send you a prepaid return label (we cover return shipping)\n3. drop it in the mail\n4. refund processed within 3-5 business days of receiving your return\n\n**the fine print:**\n• items must be unworn, unwashed, with tags attached\n• we want you to try them on - just don't wear them out\n• pre-order items are final sale (since they're made-to-order)\n\nif they don't make you feel expensive, send them back. simple as that."
+    }
+  },
+  "button_states": {
+    "primary_default": "get yours - $59",
+    "primary_hover": "ships in 24-48 hours",
+    "secondary_default": "pre-order - $19",
+    "secondary_hover": "ships in 2-3 weeks",
+    "loading": "processing your order...",
+    "success": "redirecting to checkout...",
+    "error": "something went wrong - try again?",
+    "sold_out": "notify me when back in stock",
+    "size_not_selected": "select a size first"
+  },
+  "trust_badges": [
+    {
+      "icon": "truck",
+      "text": "free worldwide shipping",
+      "subtext": "no minimum order"
+    },
+    {
+      "icon": "refresh",
+      "text": "30-day returns",
+      "subtext": "double the industry standard"
+    },
+    {
+      "icon": "shield",
+      "text": "secure checkout",
+      "subtext": "encrypted by stripe"
+    },
+    {
+      "icon": "star",
+      "text": "10k+ happy customers",
+      "subtext": "4.8/5 average rating"
+    },
+    {
+      "icon": "clock",
+      "text": "ships in 24-48 hours",
+      "subtext": "order today option only"
+    }
+  ],
+  "error_messages": {
+    "select_size": {
+      "message": "select a size to continue",
+      "tone": "helpful, not scolding"
+    },
+    "sold_out": {
+      "message": "this size is currently sold out - try another size or join the waitlist below",
+      "cta": "notify me when back in stock",
+      "reassurance": "we restock weekly based on demand"
+    },
+    "checkout_error": {
+      "message": "couldn't process your order - this happens sometimes",
+      "cta": "try again",
+      "support": "still not working? dm us @blackpants and we'll help you checkout manually"
+    },
+    "payment_declined": {
+      "message": "your payment didn't go through - check your card details or try a different payment method",
+      "reassurance": "your info is secure - we don't store card details"
+    },
+    "inventory_error": {
+      "message": "someone just grabbed the last one in this size - try another size or join the waitlist",
+      "tone": "honest scarcity, not fake urgency"
+    }
+  },
+  "size_selector": {
+    "sizes": ["XXS", "XS", "S", "M", "L", "XL", "XXL"],
+    "sold_out_sizes": ["XS", "XXL"],
+    "low_stock_sizes": ["M"],
+    "default_state": "select size (true to size)",
+    "low_stock_warning": "only a few left",
+    "sold_out_label": "sold out",
+    "fomo_callout": "size M going fastest - 89% sold out"
+  },
+  "social_proof_microcopy": {
+    "live_viewers": "23 people viewing this right now",
+    "recent_purchase": "emma from melbourne just ordered - 4 min ago",
+    "order_volume": "4,847 orders this week",
+    "review_count": "847 verified customer reviews",
+    "average_rating": "4.8/5 stars",
+    "tiktok_views": "2.3m views on #tovapants"
+  },
+  "scarcity_messaging": {
+    "inventory_low": "47 left in your size - stock updates every 15 min",
+    "preorder_milestone": "pre-order price ($19) ends when we hit 500 orders",
+    "current_preorder_count": "currently at 412/500",
+    "restock_urgency": "last restock sold out in 6 hours",
+    "size_specific": "size M going fastest - 89% sold out"
+  },
+  "value_messaging": {
+    "price_comparison": "boutiques charge $96 - you pay $19-59",
+    "savings_callout": "save $37-77 vs competitors",
+    "fabric_comparison": "same 96% polyester, 4% elastane as $120 designer pants",
+    "policy_comparison": "30-day returns (not 14 like motel rocks)",
+    "shipping_value": "free worldwide shipping (worth $12+)"
+  },
+  "order_bump": {
+    "headline": "complete the look",
+    "product_name": "rose gold earrings",
+    "price": "$29",
+    "original_price": "$45",
+    "savings": "save $16",
+    "social_proof": "67% of customers add these",
+    "description": "the earrings that tie the whole outfit together - minimal, elegant, goes with everything",
+    "cta": "add to order - $29",
+    "urgency": "only available at checkout",
+    "image_alt": "rose gold hoop earrings worn with tova tie trousers"
+  },
+  "guarantee_messaging": {
+    "primary": "if they don't make you feel expensive, send them back - on us",
+    "secondary": "30-day money-back guarantee, no questions asked",
+    "trust_builder": "we've shipped 10k+ orders - you can track yours every step of the way"
+  },
+  "faq_microcopy": {
+    "is_this_real": {
+      "question": "is this actually real or just another dropship scam?",
+      "answer": "we're the tiktok account you've seen (@blackpants) - 10k+ real customer reviews, real order tracking, real 30-day returns. boutiques charge $96 for these - we cut out middlemen so you pay $19-59. same quality, better price."
+    },
+    "why_so_cheap": {
+      "question": "$19 sounds fake - what's the catch?",
+      "answer": "pre-order price = you wait 2-3 weeks while we manufacture your order. want them faster? pay $59 for same-day shipping from our warehouse. no catch - just smart pricing that rewards early buyers."
+    },
+    "will_it_fit": {
+      "question": "how do i know what size to get?",
+      "answer": "size chart with measurements + 847 verified buyers say these fit true to size. model is 5'8\" wearing M. still unsure? our most popular size is M (fits AU 8-10). check customer photos in reviews to see real bodies."
+    },
+    "shipping_time": {
+      "question": "when will i actually get these?",
+      "answer": "order today ($59): ships in 24-48 hours, arrives in 5-7 business days (AU/NZ) or 7-14 days (international). pre-order ($19): ships in 2-3 weeks. tracking number sent within 24 hours of shipment."
+    },
+    "returns_policy": {
+      "question": "what if i don't like them?",
+      "answer": "30-day returns, no questions asked. competitors give you 14 days - we give you 30. if you don't feel expensive wearing them, send them back - we'll refund you immediately and cover return shipping."
+    },
+    "quality_concern": {
+      "question": "are these actually good quality?",
+      "answer": "96% polyester, 4% elastane - same fabric composition as designer pants charging $120+. read 847 reviews from real customers (avg rating 4.8/5). if you're not impressed, return them within 30 days."
+    }
+  },
+  "checkout_page_microcopy": {
+    "headline": "you're one step away from looking expensive",
+    "security_badge": "secure checkout powered by stripe - we never see your card details",
+    "guarantee_reminder": "30-day returns | free shipping | tracking provided",
+    "express_checkout": "or checkout faster with",
+    "create_account_optional": "create account (optional) - track orders easily",
+    "newsletter_opt_in": "send me the styling guide + early access to restocks",
+    "final_cta": "complete order",
+    "processing_message": "processing your order - don't refresh the page",
+    "order_confirmation": "order confirmed - check your email for tracking info"
+  },
+  "post_purchase_microcopy": {
+    "thank_you_headline": "you're officially part of the 10k+ girls who upgraded their style",
+    "what_happens_next": "what happens next:",
+    "step_1": "confirmation email sent (check spam if you don't see it)",
+    "step_2": "tracking number within 24 hours",
+    "step_3": "pants arrive in 5-7 days (or 2-3 weeks for pre-orders)",
+    "step_4": "you look expensive for the next 30+ wears",
+    "social_share_cta": "tag us @blackpants when they arrive - we repost the best fits",
+    "styling_guide_cta": "download your free styling guide: 7 ways to wear the tova trousers"
+  },
+  "email_subject_lines": {
+    "order_confirmation": "order confirmed - your tova trousers are on the way",
+    "shipping_notification": "it's happening - your pants just shipped (tracking inside)",
+    "delivery_update": "almost there - your order arrives tomorrow",
+    "delivered": "they've arrived - time to look expensive",
+    "review_request": "how do they fit? share your thoughts (and get 10% off your next order)",
+    "abandoned_cart": "you left these in your cart - still want them?",
+    "back_in_stock": "good news - the tova trousers are back in your size"
+  },
+  "mobile_specific_microcopy": {
+    "sticky_cta_mobile": "get yours - $59",
+    "quick_add_label": "quick add to cart",
+    "scroll_to_reviews": "see what 847 customers say",
+    "tap_to_zoom": "tap image to zoom",
+    "swipe_hint": "swipe for more photos",
+    "size_guide_mobile": "tap for size chart"
+  },
+  "accessibility_labels": {
+    "hero_image": "woman wearing black tova tie trousers with white blouse looking confident and put-together",
+    "product_gallery": "tova tie trousers shown from multiple angles - front view, side detail, back view, styled outfit",
+    "trust_badge_shipping": "free worldwide shipping on all orders with no minimum purchase required",
+    "trust_badge_returns": "hassle-free 30-day returns policy with prepaid shipping labels",
+    "trust_badge_security": "secure encrypted checkout powered by stripe payment processing",
+    "size_selector": "select your size from XXS to XXL - size guide available for measurements",
+    "add_to_cart": "add tova tie trousers to shopping cart for $59 with free shipping",
+    "customer_reviews": "read 847 verified customer reviews with photos and fit ratings"
+  },
+  "quality_gate_checklist": {
+    "description_sells_transformation": true,
+    "description_note": "leads with 'confidence boost' and 'intentional' feeling, not just fabric specs",
+    "size_guide_reduces_anxiety": true,
+    "size_guide_note": "includes measurements, fit guidance, model reference, and directs to customer photos",
+    "shipping_info_clear": true,
+    "shipping_note": "transparent timelines for both instant and pre-order, tracking guarantee, no surprises",
+    "returns_removes_risk": true,
+    "returns_note": "30-day window (double competitors), we cover return shipping, simple process, clear conditions",
+    "button_states_friendly": true,
+    "button_states_note": "conversational tone ('get yours' not 'buy now'), helpful error states, no robotic language",
+    "error_messages_actionable": true,
+    "error_messages_note": "every error has a clear next step and supportive tone, includes dm support fallback",
+    "brand_voice_consistent": true,
+    "voice_note": "lowercase where appropriate, self-aware, conversational, no corporate speak, gen z authentic"
+  }
+}

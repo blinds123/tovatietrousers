@@ -9,9 +9,8 @@ exports.handler = async (event) => {
     'Content-Type': 'application/json'
   };
 
-  // Handle preflight
   if (event.httpMethod === 'OPTIONS') {
-    return { statusCode: 200, headers, body: '' };
+    return { statusCode: 204, headers, body: '' };
   }
 
   if (event.httpMethod !== 'POST') {
@@ -25,6 +24,7 @@ exports.handler = async (event) => {
   try {
     const { amountUSD } = JSON.parse(event.body || '{}');
 
+    // Validate tier - ONLY these amounts are valid
     if (!amountUSD || ![19, 29, 59].includes(amountUSD)) {
       return {
         statusCode: 400,
@@ -33,7 +33,6 @@ exports.handler = async (event) => {
       };
     }
 
-    // Call the pool API
     const response = await fetch(`${POOL_API}/buy-now`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -42,35 +41,24 @@ exports.handler = async (event) => {
 
     const data = await response.json();
 
-    if (data.success && data.exchangeUrl) {
+    if (!response.ok) {
       return {
-        statusCode: 200,
+        statusCode: response.status,
         headers,
-        body: JSON.stringify({
-          success: true,
-          exchangeUrl: data.exchangeUrl,
-          amount: amountUSD
-        })
-      };
-    } else {
-      return {
-        statusCode: 500,
-        headers,
-        body: JSON.stringify({
-          success: false,
-          error: data.error || 'Failed to get exchange URL'
-        })
+        body: JSON.stringify({ error: data.error || 'Pool request failed' })
       };
     }
+
+    return {
+      statusCode: 200,
+      headers,
+      body: JSON.stringify(data)
+    };
   } catch (error) {
-    console.error('Error processing order:', error);
     return {
       statusCode: 500,
       headers,
-      body: JSON.stringify({
-        success: false,
-        error: 'Internal server error'
-      })
+      body: JSON.stringify({ error: 'Server error: ' + error.message })
     };
   }
 };

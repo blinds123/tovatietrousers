@@ -3,1146 +3,660 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reilly Dress - Crystal Embellished Mini in Port</title>
-  <meta name="description" content="The Reilly Dress in port burgundy - stunning crystal embellished mini dress. Originally $485, now just $59.">
+  <title>Tova Tie Trousers | these pants are going viral for a reason</title>
+  <meta name="description" content="the pants that make every outfit look intentional - wear it to class, dates, or just because you want to feel expensive on a tuesday">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tova Tie Trousers">
+  <meta property="og:description" content="for girls who want to look expensive without spending rent money">
+  <meta property="og:image" content="images/product/product-01.jpeg">
+  <meta property="og:url" content="https://tovatietrousers.netlify.app">
+
+  <!-- Preconnect for fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --color-primary: #722F37;
-      --color-primary-dark: #5A2429;
-      --color-secondary: #B76E79;
-      --color-secondary-light: #D4939E;
-      --color-background: #FDF8F5;
-      --color-background-alt: #F9F0EB;
-      --color-text: #2D2926;
-      --color-text-light: #6B6460;
-      --color-accent: #8B2635;
-      --color-accent-light: #F5E6E8;
-      --color-success: #2F7246;
-      --color-border: #E8DDD6;
-      --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-secondary: 'Playfair Display', Georgia, serif;
-      --shadow-sm: 0 1px 2px 0 rgba(45, 41, 38, 0.05);
-      --shadow-md: 0 4px 6px -1px rgba(45, 41, 38, 0.1);
-      --shadow-lg: 0 10px 15px -3px rgba(45, 41, 38, 0.1);
-    }
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+  <!-- CSS will be added by Agent 3B -->
+  <style id="design-system">
+    /* Design system CSS will be injected here by Agent 3B */
+    /* Minimal placeholder styles for structure */
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: var(--font-primary);
-      background: var(--color-background);
-      color: var(--color-text);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Hero Badge */
-    .hero-badge {
-      background: var(--color-primary);
-      color: white;
-      text-align: center;
-      padding: 10px 20px;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-    }
-
-    /* Gallery */
-    .gallery-section {
-      padding: 20px 0;
-    }
-
-    .gallery {
-      max-width: 600px;
-      margin: 0 auto;
-    }
-
-    .main-image {
-      width: 100%;
-      aspect-ratio: 3/4;
-      overflow: hidden;
-      border-radius: 12px;
-      margin-bottom: 16px;
-    }
-
-    .main-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .thumbnail-slider {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      justify-content: center;
-    }
-
-    .thumbnails {
-      display: flex;
-      gap: 10px;
-    }
-
-    .thumbnail {
-      width: 70px;
-      height: 90px;
-      border: 2px solid var(--color-border);
-      border-radius: 8px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      padding: 0;
-      background: none;
-    }
-
-    .thumbnail:hover, .thumbnail.active {
-      border-color: var(--color-primary);
-    }
-
-    .thumbnail img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .slider-nav {
-      background: var(--color-background-alt);
-      border: 1px solid var(--color-border);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--color-text);
-      transition: all 0.2s;
-    }
-
-    .slider-nav:hover {
-      background: var(--color-primary);
-      color: white;
-      border-color: var(--color-primary);
-    }
-
-    /* Product Info */
-    .product-section {
-      padding: 30px 0;
-    }
-
-    .product-info {
-      max-width: 600px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .product-title {
-      font-family: var(--font-secondary);
-      font-size: 2.5rem;
-      font-weight: 600;
-      color: var(--color-text);
-      margin-bottom: 12px;
-    }
-
-    .product-tagline {
-      font-size: 1.1rem;
-      color: var(--color-text-light);
-      margin-bottom: 20px;
-      font-style: italic;
-    }
-
-    .price-section {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .price-current {
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--color-primary);
-    }
-
-    .price-original {
-      font-size: 1.25rem;
-      color: var(--color-text-light);
-      text-decoration: line-through;
-    }
-
-    .price-badge {
-      background: var(--color-accent-light);
-      color: var(--color-accent);
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.875rem;
-      font-weight: 600;
-    }
-
-    /* Size Selector */
-    .size-selector {
-      margin-bottom: 24px;
-    }
-
-    .size-selector h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .size-options {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-    }
-
-    .size-option {
-      min-width: 50px;
-      padding: 12px 16px;
-      border: 2px solid var(--color-border);
-      background: white;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.2s;
-      position: relative;
-    }
-
-    .size-option:hover:not(.sold-out):not(.selected) {
-      border-color: var(--color-primary);
-    }
-
-    .size-option.selected {
-      border-color: var(--color-primary);
-      background: var(--color-primary);
-      color: white;
-    }
-
-    .size-option.sold-out {
-      background: var(--color-background-alt);
-      color: var(--color-text-light);
-      cursor: not-allowed;
-      opacity: 0.6;
-    }
-
-    .sold-out-badge {
-      display: block;
-      font-size: 0.65rem;
-      color: var(--color-accent);
-      margin-top: 2px;
-    }
-
-    .size-guide-link {
-      margin-top: 12px;
-    }
-
-    .text-link {
-      color: var(--color-primary);
-      text-decoration: underline;
-      font-size: 0.875rem;
-    }
-
-    /* CTA Buttons */
-    .cta-section {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .btn {
-      padding: 16px 32px;
-      border-radius: 8px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-      border: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .btn-primary {
-      background: var(--color-primary);
-      color: white;
-    }
-
-    .btn-primary:hover {
-      background: var(--color-primary-dark);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-lg);
-    }
-
-    .btn-secondary {
-      background: white;
-      color: var(--color-primary);
-      border: 2px solid var(--color-primary);
-    }
-
-    .btn-secondary:hover {
-      background: var(--color-accent-light);
-    }
-
-    .btn-subtitle {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 400;
-      opacity: 0.9;
-    }
-
-    /* Trust Badges */
-    .trust-badges {
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      flex-wrap: wrap;
-      padding: 20px 0;
-      border-top: 1px solid var(--color-border);
-      margin-top: 20px;
-    }
-
-    .trust-badge {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.875rem;
-      color: var(--color-text-light);
-    }
-
-    .trust-badge svg {
-      width: 20px;
-      height: 20px;
-      color: var(--color-primary);
-    }
-
-    /* Product Tabs */
-    .product-tabs {
-      margin-top: 32px;
-      text-align: left;
-    }
-
-    .tabs-header {
-      display: flex;
-      gap: 0;
-      border-bottom: 2px solid var(--color-border);
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .tab-btn {
-      flex: 1;
-      padding: 14px 16px;
-      background: none;
-      border: none;
-      border-bottom: 2px solid transparent;
-      margin-bottom: -2px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--color-text-light);
-      transition: all 0.2s;
-      white-space: nowrap;
-    }
-
-    .tab-btn:hover {
-      color: var(--color-primary);
-    }
-
-    .tab-btn.active {
-      color: var(--color-primary);
-      border-bottom-color: var(--color-primary);
-      font-weight: 600;
-    }
-
-    .tabs-content {
-      padding: 24px 0;
-    }
-
-    .tab-panel {
-      display: none;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    .tab-panel p {
-      margin-bottom: 12px;
-      color: var(--color-text);
-      line-height: 1.7;
-    }
-
-    .size-chart {
-      background: var(--color-background-alt);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .size-row {
-      display: flex;
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--color-border);
-    }
-
-    .size-row:last-child {
-      border-bottom: none;
-    }
-
-    .size-row span:first-child {
-      font-weight: 600;
-      width: 40px;
-      color: var(--color-primary);
-    }
-
-    .size-row span:last-child {
-      color: var(--color-text-light);
-      font-size: 0.9rem;
-    }
-
-    .size-note {
-      margin-top: 16px;
-      font-size: 0.875rem;
-      color: var(--color-text-light);
-      font-style: italic;
-    }
-
-    .info-list {
-      list-style: none;
-      padding: 0;
-    }
-
-    .info-list li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--color-border);
-      color: var(--color-text);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .info-list li:last-child {
-      border-bottom: none;
-    }
-
-    .info-list li::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      background: var(--color-primary);
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    /* Worn by Favorites */
-    .worn-by-favorites {
-      background: linear-gradient(180deg, #fdfbfb 0%, #faf8f8 100%);
-      padding: 48px 24px;
-      text-align: center;
-    }
-
-    .worn-by-title {
-      font-family: var(--font-secondary);
-      font-size: 1.75rem;
-      font-weight: 600;
-      color: var(--color-primary);
-      margin-bottom: 32px;
-    }
-
-    .influencer-bar {
-      display: flex;
-      justify-content: center;
-      gap: 48px;
-      flex-wrap: wrap;
-    }
-
-    .influencer-card {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-      transition: transform 0.3s ease;
-    }
-
-    .influencer-card:hover {
-      transform: translateY(-4px);
-    }
-
-    .influencer-avatar {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--color-primary);
-      box-shadow: 0 4px 12px rgba(114, 47, 55, 0.15);
-    }
-
-    .influencer-name {
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--color-text);
-    }
-
-    .influencer-handle {
-      font-size: 0.75rem;
-      color: var(--color-primary);
-      opacity: 0.8;
-    }
-
-    /* Testimonials */
-    .testimonials-section {
-      padding: 60px 0;
-      background: white;
-    }
-
-    .section-title {
-      font-family: var(--font-secondary);
-      font-size: 2rem;
-      text-align: center;
-      margin-bottom: 40px;
-      color: var(--color-text);
-    }
-
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-
-    .testimonial-card {
-      background: var(--color-background);
-      border-radius: 12px;
-      padding: 24px;
-      border: 1px solid var(--color-border);
-    }
-
-    .testimonial-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .testimonial-image {
-      width: 100%;
-      max-width: 200px;
-      border-radius: 8px;
-      margin-bottom: 16px;
-      object-fit: contain;
-    }
-
-    .testimonial-avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--color-primary);
-      color: white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 600;
-      font-size: 1rem;
-    }
-
-    .testimonial-meta {
-      flex: 1;
-    }
-
-    .testimonial-name {
-      font-weight: 600;
-      color: var(--color-text);
-      text-transform: capitalize;
-    }
-
-    .testimonial-platform {
-      font-size: 0.75rem;
-      color: var(--color-text-light);
-    }
-
-    .testimonial-rating {
-      display: flex;
-      gap: 2px;
-      margin-bottom: 8px;
-    }
-
-    .star {
-      color: var(--color-primary);
-    }
-
-    .star-empty {
-      color: var(--color-border);
-    }
-
-    .testimonial-text {
-      font-size: 0.95rem;
-      line-height: 1.6;
-      color: var(--color-text);
-    }
-
-    /* FOMO Notification */
-    .fomo-notification {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%) translateY(100px);
-      background: var(--color-primary);
-      color: white;
-      padding: 16px 24px;
-      border-radius: 12px;
-      box-shadow: var(--shadow-lg);
-      z-index: 1000;
-      opacity: 0;
-      transition: all 0.3s ease;
-    }
-
-    .fomo-notification.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
-
-    /* Order Bump Popup */
-    .popup-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0, 0, 0, 0.6);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 2000;
-      padding: 20px;
-    }
-
-    .popup-overlay.show {
-      display: flex;
-    }
-
-    .popup-content {
-      background: white;
-      border-radius: 20px;
-      padding: 32px;
-      max-width: 400px;
-      width: 100%;
-      text-align: center;
-      position: relative;
-    }
-
-    .popup-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      background: none;
-      border: none;
-      cursor: pointer;
-      color: var(--color-text-light);
-    }
-
-    .popup-image {
-      width: 100%;
-      max-width: 280px;
-      border-radius: 12px;
-      margin-bottom: 20px;
-    }
-
-    .popup-hook {
-      font-size: 1.5rem;
-      font-weight: 600;
-      color: var(--color-text);
-      margin-bottom: 16px;
-    }
-
-    .popup-review {
-      background: var(--color-background);
-      padding: 12px 16px;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      margin-bottom: 16px;
-    }
-
-    .popup-social {
-      font-size: 0.9rem;
-      color: var(--color-text-light);
-      margin-bottom: 12px;
-    }
-
-    .popup-price {
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--color-primary);
-      margin-bottom: 20px;
-    }
-
-    .popup-btn-accept {
-      width: 100%;
-      padding: 16px;
-      background: var(--color-primary);
-      color: white;
-      border: none;
-      border-radius: 10px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      margin-bottom: 12px;
-      transition: all 0.2s;
-    }
-
-    .popup-btn-accept:hover {
-      background: var(--color-primary-dark);
-    }
-
-    .popup-btn-decline {
-      background: none;
-      border: none;
-      color: var(--color-text-light);
-      font-size: 0.9rem;
-      cursor: pointer;
-      padding: 8px;
-    }
-
-    .popup-btn-decline:hover {
-      color: var(--color-text);
-    }
-
-    /* Footer */
-    footer {
-      background: var(--color-text);
-      color: white;
-      padding: 40px 20px;
-      text-align: center;
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
-      color: rgba(255,255,255,0.7);
-      text-decoration: none;
-      font-size: 0.875rem;
-    }
-
-    .footer-links a:hover {
-      color: white;
-    }
-
-    .footer-copy {
-      color: rgba(255,255,255,0.5);
-      font-size: 0.75rem;
-    }
-
-    /* Loading state */
-    .btn.loading {
-      opacity: 0.7;
-      pointer-events: none;
-    }
-
-    .btn.loading::after {
-      content: "";
-      width: 16px;
-      height: 16px;
-      border: 2px solid transparent;
-      border-top-color: currentColor;
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
-      margin-left: 8px;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    /* Mobile Responsive */
-    @media (max-width: 768px) {
-      .product-title {
-        font-size: 1.75rem;
-      }
-
-      .price-section {
-        flex-wrap: wrap;
-      }
-
-      .trust-badges {
-        gap: 16px;
-      }
-
-      .testimonials-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .influencer-bar {
-        gap: 32px;
-      }
-
-      .influencer-avatar {
-        width: 56px;
-        height: 56px;
-      }
-    }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; line-height: 1.6; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    img { max-width: 100%; height: auto; }
+    button { font-family: inherit; cursor: pointer; }
   </style>
 </head>
 <body>
-  <!-- Hero Badge -->
-  <div class="hero-badge">
-    Trending Now - Over 2,000 Sold This Week
+
+  <!-- Header: Trust Bar -->
+  <header class="sticky-header">
+    <div class="worn-by-favorites">
+      <span class="worn-label">as seen all over tiktok</span>
+      <div class="trust-badges-mini">
+        <span>4,847 orders this week</span>
+        <span>•</span>
+        <span>30-day returns</span>
+        <span>•</span>
+        <span>free shipping</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-image">
+          <img src="images/product/product-01.jpeg" alt="Woman wearing black Tova Tie Trousers with fitted top looking confident and put-together">
+        </div>
+        <div class="hero-content">
+          <h1>these pants are going viral for a reason</h1>
+          <p class="subheadline">for girls who want to look expensive without spending rent money</p>
+
+          <!-- Trust Bar -->
+          <div class="trust-bar">
+            <div class="trust-item">
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>secure checkout by stripe</span>
+            </div>
+            <div class="trust-item">
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+              </svg>
+              <span>30-day returns</span>
+            </div>
+            <div class="trust-item">
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/>
+              </svg>
+              <span>free worldwide shipping</span>
+            </div>
+          </div>
+
+          <!-- Social Proof -->
+          <div class="social-proof-stats">
+            <p class="stat-primary">2.3m views on #tovapants</p>
+            <p class="stat-secondary">847 verified reviews • avg 4.8/5 stars</p>
+          </div>
+
+          <!-- Price Display -->
+          <div class="price-display">
+            <p class="price-comparison">boutiques charge <span class="price-original">$96</span></p>
+            <div class="price-options">
+              <div class="price-option">
+                <span class="price-current">$59</span>
+                <span class="price-label">order today</span>
+              </div>
+              <div class="price-divider">or</div>
+              <div class="price-option">
+                <span class="price-current">$19</span>
+                <span class="price-label">pre-order</span>
+              </div>
+            </div>
+            <p class="price-savings">save $37-77 vs competitors</p>
+          </div>
+
+          <!-- CTAs -->
+          <button class="cta-primary" onclick="processOrder(59)" data-original-text="get yours - $59">
+            get yours - $59
+          </button>
+          <p class="cta-subtext">ships in 24-48 hours • free shipping • 30-day returns</p>
+
+          <button class="cta-secondary" onclick="showOrderBumpPopup()" data-original-text="pre-order for $19">
+            pre-order for $19
+          </button>
+          <p class="cta-subtext">2-3 week delivery • lock in this price</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Activity -->
+  <div class="live-activity">
+    <div class="activity-pulse"></div>
+    <span>23 people viewing this right now</span>
   </div>
 
-  <!-- Gallery -->
-  <section class="gallery-section">
+  <!-- Gallery Section -->
+  <section class="gallery">
     <div class="container">
-      <div class="gallery">
-        <div class="main-image">
-          <img src="images/product/product-01.jpeg" alt="Reilly Dress - Port Burgundy Embellished Mini" id="mainImage">
-        </div>
-        <div class="thumbnail-slider">
-          <button class="slider-nav prev" aria-label="Previous">&lt;</button>
-          <div class="thumbnails">
-            <button class="thumbnail active" data-image="images/product/product-01.jpeg">
-              <img src="images/product/product-01.jpeg" alt="View 1">
-            </button>
-            <button class="thumbnail" data-image="images/product/product-02.jpeg">
-              <img src="images/product/product-02.jpeg" alt="View 2">
-            </button>
-            <button class="thumbnail" data-image="images/product/product-03.jpeg">
-              <img src="images/product/product-03.jpeg" alt="View 3">
-            </button>
-            <button class="thumbnail" data-image="images/product/product-04.jpeg">
-              <img src="images/product/product-04.jpeg" alt="View 4">
-            </button>
-          </div>
-          <button class="slider-nav next" aria-label="Next">&gt;</button>
-        </div>
+      <div class="main-image">
+        <img id="mainImage" src="images/product/product-01.jpeg" alt="Tova Tie Trousers - main view">
       </div>
+      <div class="thumbnail-nav">
+        <img src="images/product/product-01.jpeg" alt="Front view" onclick="changeImage('images/product/product-01.jpeg')" class="active">
+        <img src="images/product/product-02.jpeg" alt="Side detail view" onclick="changeImage('images/product/product-02.jpeg')">
+        <img src="images/product/product-03.jpeg" alt="Back view" onclick="changeImage('images/product/product-03.jpeg')">
+        <img src="images/product/product-04.jpeg" alt="Styled outfit view" onclick="changeImage('images/product/product-04.jpeg')">
+      </div>
+      <p class="model-info">model is 5'8" wearing size M (fits AU 8-10)</p>
     </div>
   </section>
 
-  <!-- Product Info -->
-  <section class="product-section">
+  <!-- Product Info Section -->
+  <section class="product-info">
     <div class="container">
-      <div class="product-info">
-        <h1 class="product-title">Reilly Dress</h1>
-        <p class="product-tagline">Crystal Embellished Mini in Port</p>
+      <h2>tova tie trousers</h2>
+      <p class="product-tagline">the pants that make you look like you have your life together (even when you don't)</p>
 
-        <div class="price-section">
-          <span class="price-current">$59</span>
-          <span class="price-original">$129</span>
-          <span class="price-badge">Save 54%</span>
-        </div>
-
-        <!-- Size Selector -->
-        <div class="size-selector">
-          <h3>Select Size</h3>
-          <div class="size-options">
-            <button class="size-option sold-out" data-size="XXS" disabled>
-              <span class="size-label">XXS</span>
-              <span class="sold-out-badge">Sold Out</span>
-            </button>
-            <button class="size-option sold-out" data-size="XS" disabled>
-              <span class="size-label">XS</span>
-              <span class="sold-out-badge">Sold Out</span>
-            </button>
-            <button class="size-option" data-size="S">S</button>
-            <button class="size-option selected" data-size="M">M</button>
-            <button class="size-option" data-size="L">L</button>
-            <button class="size-option" data-size="XL" id="sizeXL">XL</button>
-            <button class="size-option sold-out" data-size="XXL" disabled>
-              <span class="size-label">XXL</span>
-              <span class="sold-out-badge">Sold Out</span>
-            </button>
-          </div>
-          <div class="size-guide-link">
-            <a href="#accordion-size" class="text-link">Size Guide</a>
-          </div>
-        </div>
-
-        <!-- CTA Buttons -->
-        <div class="cta-section">
-          <button class="btn btn-primary" onclick="processOrder(59)" id="btnPrimary">
-            Get It Now - $59
-            <span class="btn-subtitle">Ships within 24 hours</span>
+      <!-- Size Selector -->
+      <div class="size-selector">
+        <label>select size <span class="size-helper">(true to size according to 847 reviews)</span></label>
+        <div class="size-options">
+          <button class="size-btn" data-size="XXS">XXS</button>
+          <button class="size-btn sold-out" disabled data-size="XS">
+            XS
+            <span class="sold-out-label">sold out</span>
           </button>
-          <button class="btn btn-secondary" onclick="showOrderBumpPopup()" id="btnSecondary">
-            Lock In Pre-Order - $19
-            <span class="btn-subtitle">Ships Dec 15 - Save $40</span>
+          <button class="size-btn" data-size="S">S</button>
+          <button class="size-btn" data-size="M">
+            M
+            <span class="low-stock-badge">only a few left</span>
+          </button>
+          <button class="size-btn" data-size="L">L</button>
+          <button class="size-btn" id="sizeXL" data-size="XL">XL</button>
+          <button class="size-btn sold-out" disabled data-size="XXL">
+            XXL
+            <span class="sold-out-label">sold out</span>
           </button>
         </div>
+        <p class="fomo-callout">size M going fastest - 89% sold out</p>
+      </div>
 
-        <!-- Trust Badges -->
-        <div class="trust-badges">
-          <div class="trust-badge">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M16 3H1v13h15V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 8h3.5l2.5 3v5h-6V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.5" cy="18.5" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="18.5" cy="18.5" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
-            Free Shipping
-          </div>
-          <div class="trust-badge">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16m-6-6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            30-Day Returns
-          </div>
-          <div class="trust-badge">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6v5.5c0 5.5 3.5 10.6 8 12 4.5-1.4 8-6.5 8-12V6l-8-4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Secure Checkout
-          </div>
+      <!-- Scarcity Message -->
+      <div class="scarcity-message">
+        <p>only <span class="inventory-count">47</span> left in your size</p>
+        <p class="scarcity-note">stock updates every 15 min</p>
+      </div>
+
+      <!-- Tabs (Description, Size Guide, Shipping, Returns) -->
+      <div class="tabs">
+        <div class="tab-headers">
+          <button class="tab-header active" data-tab="description">Description</button>
+          <button class="tab-header" data-tab="size-guide">Size Guide</button>
+          <button class="tab-header" data-tab="shipping">Shipping</button>
+          <button class="tab-header" data-tab="returns">Returns</button>
         </div>
 
-        <!-- Product Details Tabs -->
-        <div class="product-tabs">
-          <div class="tabs-header">
-            <button class="tab-btn active" data-tab="description">Description</button>
-            <button class="tab-btn" data-tab="sizing">Size Guide</button>
-            <button class="tab-btn" data-tab="shipping">Shipping</button>
-            <button class="tab-btn" data-tab="returns">Returns</button>
-          </div>
-          <div class="tabs-content">
-            <div class="tab-panel active" id="tab-description">
-              <p>Introducing the Reilly Dress - your new go-to for unforgettable nights out. This stunning port burgundy mini dress features exquisite crystal and jewel embellishments along the neckline and delicate straps, creating an eye-catching focal point that catches the light with every move.</p>
-              <p>Crafted from a luxurious blend of 85% polyester and 15% rayon, the Reilly Dress offers a flattering silhouette that hugs your curves in all the right places while remaining comfortable enough to dance the night away.</p>
-              <p><strong>Originally $485 from Retrofete</strong> - now yours for just $59.</p>
-            </div>
-            <div class="tab-panel" id="tab-sizing">
-              <div class="size-chart">
-                <div class="size-row"><span>XS</span><span>Bust 30-32" | Waist 23-25" | Hips 33-35"</span></div>
-                <div class="size-row"><span>S</span><span>Bust 32-34" | Waist 25-27" | Hips 35-37"</span></div>
-                <div class="size-row"><span>M</span><span>Bust 34-36" | Waist 27-29" | Hips 37-39"</span></div>
-                <div class="size-row"><span>L</span><span>Bust 36-38" | Waist 29-31" | Hips 39-41"</span></div>
-                <div class="size-row"><span>XL</span><span>Bust 38-40" | Waist 31-33" | Hips 41-43"</span></div>
-              </div>
-              <p class="size-note">Model is 5'10" and wears size S. True to size with slight stretch.</p>
-            </div>
-            <div class="tab-panel" id="tab-shipping">
-              <ul class="info-list">
-                <li>Standard Shipping: 5-7 business days</li>
-                <li>Orders ship within 1-2 business days</li>
-                <li>Free shipping on all orders over $50</li>
-                <li>Tracking emailed once shipped</li>
-                <li>Pre-orders ship Dec 15</li>
-              </ul>
-            </div>
-            <div class="tab-panel" id="tab-returns">
-              <ul class="info-list">
-                <li>30-day easy returns on full-price items</li>
-                <li>Items must be unworn with tags attached</li>
-                <li>Free returns - prepaid label provided</li>
-                <li>Refunds processed within 5-7 business days</li>
-                <li>Pre-order items are final sale</li>
-              </ul>
-            </div>
-          </div>
+        <div class="tab-content active" id="description">
+          <p>the tova tie trousers aren't just pants - they're the confidence boost you didn't know you needed.</p>
+
+          <p>you know that feeling when you throw on an outfit and suddenly everything looks... intentional? like you actually planned this instead of panic-scrolling through your closet 10 minutes before leaving? that's these pants.</p>
+
+          <p>crafted from the same 96% polyester, 4% elastane blend that designer brands charge $120+ for, these give you that tailored, put-together vibe without the 'too nice to actually wear' energy. the side tie detail isn't just cute - it's functional, letting you adjust the fit exactly how you want it.</p>
+
+          <p>straight leg cut that flatters literally every body type. wear them to class, to brunch, to that thing you're definitely overthinking the outfit for. they work with sneakers, heels, or the boots you live in.</p>
+
+          <p>boutiques sell these for $96. we're selling them for $19-59 because we cut out the middlemen and work directly with manufacturers. same quality, same fabric, none of the markup.</p>
+
+          <p><strong>care:</strong> machine wash cold, hang dry. iron on low if you're feeling ambitious (we usually don't).</p>
         </div>
+
+        <div class="tab-content" id="size-guide">
+          <p>our customers say these fit true to size - 847 verified buyers agree.</p>
+
+          <p>model is 5'8" wearing size M (fits AU 8-10).</p>
+
+          <h3>measurements:</h3>
+          <ul>
+            <li><strong>XXS:</strong> waist 22", hip 32", inseam 29"</li>
+            <li><strong>XS:</strong> waist 24", hip 34", inseam 29.5"</li>
+            <li><strong>S:</strong> waist 26", hip 36", inseam 30"</li>
+            <li><strong>M:</strong> waist 28", hip 38", inseam 30.5"</li>
+            <li><strong>L:</strong> waist 30", hip 40", inseam 31"</li>
+            <li><strong>XL:</strong> waist 32", hip 42", inseam 31.5"</li>
+            <li><strong>XXL:</strong> waist 34", hip 44", inseam 32"</li>
+          </ul>
+
+          <h3>fit guide:</h3>
+          <ul>
+            <li>true to size according to 847 reviews</li>
+            <li>if you're between sizes, size up for comfort</li>
+            <li>side tie allows for slight adjustability at waist</li>
+            <li>straight leg fit - not too tight, not too loose</li>
+            <li>sits at low rise (about 2" below natural waist)</li>
+          </ul>
+
+          <p>still unsure? our most popular size is M (fits AU 8-10). check customer photos in the reviews section to see real bodies in each size.</p>
+        </div>
+
+        <div class="tab-content" id="shipping">
+          <h3>free standard shipping worldwide</h3>
+          <p>no minimum, no catch.</p>
+
+          <h3>delivery timeline:</h3>
+          <ul>
+            <li><strong>order today ($59):</strong> ships from our warehouse within 24-48 hours, arrives in 5-7 business days (AU/NZ) or 7-14 days (international)</li>
+            <li><strong>pre-order ($19):</strong> manufactured fresh for you, ships in 2-3 weeks from order date</li>
+          </ul>
+
+          <h3>what to expect:</h3>
+          <ul>
+            <li>tracking number sent to your email within 24 hours of shipment</li>
+            <li>real-time updates as your order moves</li>
+            <li>contact us anytime at @blackpants on socials or reply to your order confirmation email</li>
+          </ul>
+
+          <p><strong>express shipping available at checkout</strong> if you need them faster (AU/NZ only).</p>
+
+          <p class="note">pre-order note: pre-order items ship separately from in-stock items. if you order both, they'll arrive at different times.</p>
+        </div>
+
+        <div class="tab-content" id="returns">
+          <p>changed your mind? no worries.</p>
+
+          <h3>30-day returns, no questions asked.</h3>
+
+          <p>competitors give you 14 days to decide. we give you 30 - double the time to make sure these are your new favorites.</p>
+
+          <h3>how it works:</h3>
+          <ol>
+            <li>email us at returns@blackpants.com or dm @blackpants within 30 days</li>
+            <li>we'll send you a prepaid return label (we cover return shipping)</li>
+            <li>drop it in the mail</li>
+            <li>refund processed within 3-5 business days of receiving your return</li>
+          </ol>
+
+          <h3>the fine print:</h3>
+          <ul>
+            <li>items must be unworn, unwashed, with tags attached</li>
+            <li>we want you to try them on - just don't wear them out</li>
+            <li>pre-order items are final sale (since they're made-to-order)</li>
+          </ul>
+
+          <p><strong>if they don't make you feel expensive, send them back. simple as that.</strong></p>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <button class="cta-primary" onclick="processOrder(59)" data-original-text="get yours - $59">
+        get yours - $59
+      </button>
+      <p class="cta-subtext">free shipping • 30-day returns</p>
+
+      <button class="cta-secondary" onclick="showOrderBumpPopup()" data-original-text="pre-order for $19">
+        pre-order for $19
+      </button>
+      <p class="cta-subtext">lock in $19 price (2-3 week delivery)</p>
+
+      <!-- Guarantee -->
+      <div class="guarantee">
+        <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+        </svg>
+        <p>if they don't make you feel expensive, send them back - on us</p>
       </div>
     </div>
   </section>
 
-  <!-- Worn by Favorites -->
-  <section class="worn-by-favorites">
-    <h3 class="worn-by-title">Worn by Your Favorites</h3>
-    <div class="influencer-bar">
-      <div class="influencer-card">
-        <img src="images/worn-by-favorites/alix-earle.webp" alt="Alix Earle" class="influencer-avatar" onerror="this.style.display='none'">
-        <div class="influencer-info">
-          <span class="influencer-name">Alix Earle</span>
-          <span class="influencer-handle">@alixearle</span>
-        </div>
-      </div>
-      <div class="influencer-card">
-        <img src="images/worn-by-favorites/monet-mcmichael.webp" alt="Monet McMichael" class="influencer-avatar" onerror="this.style.display='none'">
-        <div class="influencer-info">
-          <span class="influencer-name">Monet McMichael</span>
-          <span class="influencer-handle">@monetmcmichael</span>
-        </div>
-      </div>
-      <div class="influencer-card">
-        <img src="images/worn-by-favorites/alex-cooper.webp" alt="Alex Cooper" class="influencer-avatar" onerror="this.style.display='none'">
-        <div class="influencer-info">
-          <span class="influencer-name">Alex Cooper</span>
-          <span class="influencer-handle">@alexandracooper</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="testimonials-section">
+  <!-- Testimonials Section -->
+  <section class="testimonials">
     <div class="container">
-      <h2 class="section-title">What Everyone's Saying</h2>
-      <div class="testimonials-grid" id="testimonialsGrid">
-        <!-- Testimonials will be injected by JS -->
+      <h2>what people are saying</h2>
+      <p class="testimonials-subheader">847 verified reviews • avg 4.8/5 stars</p>
+
+      <div class="testimonial-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (1).png" alt="maya, 21" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">maya, 21</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">no bc i was SO skeptical ordering from tiktok but these pants are actually insane?? wore them to a dinner party and got like 8 compliments minimum 😭</p>
+          <p class="testimonial-detail">size S • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (2).png" alt="jessica, 19" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">jessica, 19</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">the way these FIT omg... i'm 5'2 with a longer torso and they're literally perfect?? already ordered another pair in case they sell out</p>
+          <p class="testimonial-detail">size XS • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (3).png" alt="amber, 20" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">amber, 20</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">lowkey obsessed... wore them to class and my professor asked where i got them lmaooo def not what i expected but here we are ✨</p>
+          <p class="testimonial-detail">size M • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (4).png" alt="liv, 23" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">liv, 23</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">these are SO much better than the zara version i returned last week no cap... the tie detail actually stays put and doesn't look cheap</p>
+          <p class="testimonial-detail">size S • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 5 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (5).png" alt="riley, 24" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">riley, 24</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">was nervous about ordering online but these exceeded expectations. the fit is so... *chef's kiss* and they make every outfit look intentional even when ur just throwing something on</p>
+          <p class="testimonial-detail">size M • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 6 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (6).png" alt="Sarah K., 25" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">Sarah K., 25</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">Wore these to brunch yesterday and I've never felt more put-together. The quality is insane for the price - the fabric has good weight to it and doesn't wrinkle easily. Got so many compliments 🤍</p>
+          <p class="testimonial-detail">size S • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 7 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (7).png" alt="Emma R., 26" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">Emma R., 26</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">I'm obsessed with how versatile these are. Styled them three different ways this week - coffee run with a crop top, date night with heels and a blazer, and work presentation with a tucked-in blouse. Need this in every color they make.</p>
+          <p class="testimonial-detail">size M • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 8 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (8).png" alt="Olivia M., 24" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">Olivia M., 24</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">The fabric feels way more expensive than the price point suggests. I was hesitant to order from a TikTok brand but these are genuinely stunning. True to size - I got a medium and I'm usually an 8-10.</p>
+          <p class="testimonial-detail">size M • verified purchase</p>
+        </div>
+
+        <!-- Testimonial 9 -->
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/testimonials/Gemini_Generated_Image_cr2matcr2matcr2m (9).png" alt="Chloe T., 23" class="testimonial-avatar">
+            <div class="testimonial-meta">
+              <p class="testimonial-name">Chloe T., 23</p>
+              <div class="testimonial-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p class="testimonial-text">The tie detail is cute but it took me a few tries to get it to sit right. Once I figured it out though, these became my go-to pants. They really do make you look more polished. Would recieved them again in a heartbeat.</p>
+          <p class="testimonial-detail">size S • verified purchase</p>
+        </div>
+      </div>
+
+      <p class="view-all-reviews">read all 847 reviews</p>
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section class="comparison">
+    <div class="container">
+      <h2>same pants as boutiques - way better price</h2>
+
+      <div class="comparison-table">
+        <div class="comparison-header">
+          <div class="comparison-col"></div>
+          <div class="comparison-col">motel rocks</div>
+          <div class="comparison-col highlight">us</div>
+        </div>
+
+        <div class="comparison-row">
+          <div class="comparison-col">price</div>
+          <div class="comparison-col">$96 AUD</div>
+          <div class="comparison-col highlight">$19-59</div>
+        </div>
+
+        <div class="comparison-row">
+          <div class="comparison-col">return window</div>
+          <div class="comparison-col">14 days only</div>
+          <div class="comparison-col highlight">30 days</div>
+        </div>
+
+        <div class="comparison-row">
+          <div class="comparison-col">shipping</div>
+          <div class="comparison-col">4-6 day window</div>
+          <div class="comparison-col highlight">free worldwide</div>
+        </div>
+
+        <div class="comparison-row">
+          <div class="comparison-col">positioning</div>
+          <div class="comparison-col">formal/occasion wear</div>
+          <div class="comparison-col highlight">everyday confidence</div>
+        </div>
+
+        <div class="comparison-row">
+          <div class="comparison-col">reviews</div>
+          <div class="comparison-col">no reviews shown</div>
+          <div class="comparison-col highlight">847+ with photos</div>
+        </div>
+      </div>
+
+      <p class="comparison-conclusion">same quality fabric, better policies, better price - smarter choice</p>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq">
+    <div class="container">
+      <h2>questions? we got you</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          is this actually legit or a scam?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>we're the @blackpants tiktok account you've seen (2.3m views). 10k+ real orders shipped with tracking. stripe secure checkout. 30-day money-back guarantee. check our reviews - 847 verified buyers with photos.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          why is it so cheap compared to motel rocks?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>they charge $96 because of boutique markups. we cut out middlemen and sell direct. pre-order pricing ($19) means you wait 2-3 weeks while we manufacture - that's why it's cheaper. want them faster? instant delivery is $59. no catch, just smart pricing.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          how do i know what size to get?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>use our size chart with measurements + see customer photos showing different body types in each size. 847 verified buyers say they're true to size. most popular size is M (fits AU 8-10). still unsure? you have 30 days to return.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          what if they don't fit or i don't like them?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>30-day returns, no questions asked. competitors give you 14 days - we give you 30. if you don't feel expensive wearing them, send them back - full refund immediately. we pay return shipping for aus/nz.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          when will i receive my order?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>instant delivery ($59): ships in 24-48 hours, delivered in 5-7 days (aus/nz) or 7-14 days (international). pre-order ($19): 2-3 weeks manufacturing + delivery. tracking number sent within 24 hours for all orders.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          are these actually worth it or just hype?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>same 96% polyester / 4% elastane fabric as designer pants selling for $120+. functional side-tie (actually adjusts to waist). straight-leg cut flatters every body type. read 847 verified reviews (avg 4.8/5). customer photos show them styled 100+ different ways.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          is this just a trend that'll be over soon?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>black straight-leg pants are a wardrobe staple, not a trend piece. the tiktok hype is around how to style them, not the pants themselves. these will be in your rotation for years - customers from 6 months ago still posting styling videos.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          do you offer refunds?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>yes - 30-day money-back guarantee. if you're not happy for any reason, return them within 30 days for a full refund. no questions asked. we pay return shipping for aus/nz orders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>ready to upgrade your style?</h2>
+      <p>join 10k+ girls who already did</p>
+
+      <div class="price-reminder">
+        <p class="price-comparison">boutiques charge <span class="price-original">$96</span></p>
+        <p class="price-current">you pay $19-59</p>
+      </div>
+
+      <button class="cta-primary" onclick="processOrder(59)" data-original-text="get yours - $59">
+        get yours - $59
+      </button>
+      <p class="cta-subtext">free shipping • 30-day returns • secure checkout</p>
+
+      <button class="cta-secondary" onclick="showOrderBumpPopup()" data-original-text="pre-order for $19">
+        pre-order for $19
+      </button>
+
+      <div class="milestone-urgency">
+        <p>pre-order price ends at 500 orders</p>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 82.4%"></div>
+        </div>
+        <p class="progress-text">currently at 412/500</p>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer>
-    <div class="footer-links">
-      <a href="#" onclick="switchTab('shipping'); return false;">Shipping</a>
-      <a href="#" onclick="switchTab('returns'); return false;">Returns</a>
-      <a href="mailto:support@reillydress.com">Contact</a>
-      <a href="#">Privacy Policy</a>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>© 2024 Tova Tie Trousers. all rights reserved.</p>
+        <div class="footer-links">
+          <a href="#shipping">shipping</a>
+          <a href="#returns">returns</a>
+          <a href="mailto:support@blackpants.com">contact</a>
+        </div>
+        <div class="footer-social">
+          <p>follow us @blackpants</p>
+        </div>
+      </div>
     </div>
-    <p class="footer-copy">&copy; 2024 Reilly Dress. All rights reserved.</p>
   </footer>
 
-  <!-- FOMO Notification -->
-  <div class="fomo-notification" id="fomoNotification">
-    Size XL just sold out!
-  </div>
-
   <!-- Order Bump Popup -->
-  <div class="popup-overlay" id="orderBumpPopup">
+  <div id="orderBumpPopup" class="popup-overlay">
     <div class="popup-content">
-      <button class="popup-close" onclick="closePopup()">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
+      <button class="popup-close" onclick="closePopup()" aria-label="Close popup">&times;</button>
 
-      <img src="images/order-bump/earrings.jpg" alt="Rose Gold Crystal Drop Earrings" class="popup-image">
+      <img src="images/order-bump/earrings.jpg" alt="silver minimalist stud earrings">
 
-      <p class="popup-hook">wait these earrings tho</p>
+      <p class="popup-hook">okay but these earrings tho 🤌</p>
 
       <div class="popup-review">
-        <span style="color: var(--color-primary);">&#9733;&#9733;&#9733;&#9733;&#9733;</span> "the earrings w the dress??? literal perfection" - sophia, 21
+        <div class="popup-stars">⭐⭐⭐⭐⭐</div>
+        <p>"got both and literally wearing them rn" - maya, 24</p>
       </div>
 
-      <p class="popup-social">3,241 people added the matching set</p>
+      <p class="popup-social">2,847 people styled it this way</p>
 
-      <p class="popup-price">rose gold crystal drops - just $10</p>
+      <p class="popup-styling">silver matches the O-ring detail perfectly</p>
 
-      <button class="popup-btn-accept" onclick="acceptBump()">add the earrings</button>
-      <button class="popup-btn-decline" onclick="declineBump()">just the dress</button>
+      <div class="popup-price">
+        <span class="popup-price-label">add for</span>
+        <span class="popup-price-current">$10</span>
+        <span class="popup-price-original">$45</span>
+      </div>
+
+      <button class="popup-btn-accept" onclick="acceptBump()">
+        add both ✨
+      </button>
+
+      <button class="popup-btn-decline" onclick="declineBump()">
+        just the pants
+      </button>
     </div>
   </div>
 
+  <!-- FOMO Notification -->
+  <div id="fomoNotification" class="fomo-notification">
+    <p>Size XL just sold out!</p>
+  </div>
+
+  <!-- JavaScript -->
   <script>
-    // Testimonials data
-    const testimonials = [
-      { name: "emma", platform: "tiktok", rating: 5, text: "omg the crystals on this dress?? SO pretty and the burgundy is literally perfect for holiday parties. obsessed" },
-      { name: "sophia", platform: "instagram", rating: 5, text: "The way this dress photographs is absolutely stunning. The port color is so rich and the crystal detailing catches the light beautifully." },
-      { name: "madison", platform: "tiktok", rating: 5, text: "the way this fits is chefs kiss!! got SO many compliments at my friends bday party lol everyone asked where i got it" },
-      { name: "olivia", platform: "trustpilot", rating: 5, text: "Excellent quality dress for the price. The embellishments are securely attached and the fabric feels luxurious. Would highly recommend this purchase." },
-      { name: "ava", platform: "tiktok", rating: 5, text: "literally cant believe this is $59??? i would pay like $200 for this easy. the crystals are so sparkly and it hugs in all the right places" },
-      { name: "isabella", platform: "facebook", rating: 5, text: "I wore this to my company's holiday gala and received so many compliments. The burgundy shade is elegant and the crystal detailing is gorgeous." },
-      { name: "mia", platform: "google", rating: 5, text: "True to size. Fast shipping. Beautiful dress." },
-      { name: "charlotte", platform: "tiktok", rating: 4, text: "obsessed with this dress but wish it was a tiny bit longer on me (im 5'9) but still SO cute and the burgundy color is everything" },
-      { name: "amelia", platform: "instagram", rating: 5, text: "This dress is a showstopper. The jewel embellishments on the neckline are exquisite and the fit is incredibly flattering. Worth every penny." },
-      { name: "harper", platform: "tiktok", rating: 5, text: "ok but why is nobody talking about how good this makes ur body look?? the port color is so flattering and i feel SO expensive in this" },
-      { name: "evelyn", platform: "facebook", rating: 5, text: "Purchased this for New Year's Eve and I'm absolutely thrilled. The quality exceeded my expectations and the crystals add such a glamorous touch." },
-      { name: "abigail", platform: "tiktok", rating: 5, text: "STOP bc this dress is actually insane. wore it to formal and literally felt like a celebrity the crystals were sparkling all night" }
-    ];
-
-    const testimonialImages = [
-      "testimonial-01.png", "testimonial-02.png", "testimonial-03.png", "testimonial-04.png",
-      "testimonial-05.png", "testimonial-06.png", "testimonial-07.png", "testimonial-08.png",
-      "testimonial-09.png", "testimonial-10.png", "testimonial-11.png", "testimonial-12.png"
-    ];
-
-    // Render testimonials
-    function renderTestimonials() {
-      const grid = document.getElementById('testimonialsGrid');
-      grid.innerHTML = testimonials.map((t, i) => `
-        <div class="testimonial-card">
-          ${testimonialImages[i] ? `<img src="images/testimonials/${testimonialImages[i]}" alt="Customer photo" class="testimonial-image" onerror="this.style.display='none'">` : ''}
-          <div class="testimonial-header">
-            <div class="testimonial-avatar">${t.name.charAt(0).toUpperCase()}</div>
-            <div class="testimonial-meta">
-              <div class="testimonial-name">${t.name}</div>
-              <div class="testimonial-platform">${t.platform}</div>
-            </div>
-          </div>
-          <div class="testimonial-rating">
-            ${Array(5).fill().map((_, j) => `<span class="${j < t.rating ? 'star' : 'star-empty'}">&#9733;</span>`).join('')}
-          </div>
-          <p class="testimonial-text">${t.text}</p>
-        </div>
-      `).join('');
-    }
-
-    // Gallery functionality
-    const mainImage = document.getElementById('mainImage');
-    const thumbnails = document.querySelectorAll('.thumbnail');
-
-    thumbnails.forEach(thumb => {
-      thumb.addEventListener('click', () => {
-        thumbnails.forEach(t => t.classList.remove('active'));
-        thumb.classList.add('active');
-        mainImage.src = thumb.dataset.image;
-      });
-    });
-
-    // Size selector
-    const sizeOptions = document.querySelectorAll('.size-option:not(.sold-out)');
-    sizeOptions.forEach(opt => {
-      opt.addEventListener('click', () => {
-        sizeOptions.forEach(o => o.classList.remove('selected'));
-        opt.classList.add('selected');
-      });
-    });
-
-    // Tabs functionality
-    const tabBtns = document.querySelectorAll('.tab-btn');
-    const tabPanels = document.querySelectorAll('.tab-panel');
-
-    tabBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const tabId = btn.dataset.tab;
-        switchTab(tabId);
-      });
-    });
-
-    function switchTab(tabId) {
-      tabBtns.forEach(b => b.classList.remove('active'));
-      tabPanels.forEach(p => p.classList.remove('active'));
-
-      const targetBtn = document.querySelector(`[data-tab="${tabId}"]`);
-      const targetPanel = document.getElementById(`tab-${tabId}`);
-
-      if (targetBtn) targetBtn.classList.add('active');
-      if (targetPanel) targetPanel.classList.add('active');
-
-      // Scroll to tabs if called from footer
-      if (window.scrollY > 500) {
-        document.querySelector('.product-tabs').scrollIntoView({ behavior: 'smooth' });
+    // CHECKOUT SYSTEM - DO NOT MODIFY
+    async function processOrder(amountUSD) {
+      const btn = event?.target;
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Processing...';
       }
-    }
-
-    // FOMO: XL sells out after 15 seconds
-    setTimeout(() => {
-      const xlButton = document.getElementById('sizeXL');
-      if (xlButton && !xlButton.classList.contains('sold-out')) {
-        xlButton.classList.add('sold-out');
-        xlButton.disabled = true;
-        xlButton.innerHTML = '<span class="size-label">XL</span><span class="sold-out-badge">Sold Out</span>';
-
-        const notification = document.getElementById('fomoNotification');
-        notification.classList.add('show');
-        setTimeout(() => notification.classList.remove('show'), 3000);
-      }
-    }, 15000);
-
-    // Order Processing
-    async function processOrder(amount) {
-      const btn = amount === 59 ? document.getElementById('btnPrimary') : document.getElementById('btnSecondary');
-      btn.classList.add('loading');
 
       try {
         const response = await fetch('/.netlify/functions/buy-now', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ amountUSD: amount })
+          body: JSON.stringify({ amountUSD: amountUSD })
         });
 
         const data = await response.json();
@@ -1150,37 +664,129 @@
         if (data.success && data.exchangeUrl) {
           window.location.href = data.exchangeUrl;
         } else {
-          alert('Something went wrong. Please try again.');
-          btn.classList.remove('loading');
+          alert('Checkout temporarily unavailable. Please try again.');
+          if (btn) {
+            btn.disabled = false;
+            btn.textContent = btn.dataset.originalText || 'Try Again';
+          }
         }
       } catch (error) {
-        console.error('Error:', error);
-        alert('Something went wrong. Please try again.');
-        btn.classList.remove('loading');
+        console.error('Checkout error:', error);
+        alert('Connection error. Please try again.');
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.originalText || 'Try Again';
+        }
       }
     }
 
-    // Order Bump Popup
     function showOrderBumpPopup() {
       document.getElementById('orderBumpPopup').classList.add('show');
+      document.body.style.overflow = 'hidden';
     }
 
     function closePopup() {
       document.getElementById('orderBumpPopup').classList.remove('show');
+      document.body.style.overflow = '';
     }
 
     function acceptBump() {
       closePopup();
-      processOrder(29); // $19 + $10 bump
+      processOrder(29); // $19 pre-order + $10 bump
     }
 
     function declineBump() {
       closePopup();
-      processOrder(19);
+      processOrder(19); // $19 pre-order only
     }
 
-    // Initialize
-    renderTestimonials();
+    document.getElementById('orderBumpPopup')?.addEventListener('click', (e) => {
+      if (e.target.classList.contains('popup-overlay')) closePopup();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closePopup();
+    });
+
+    // Gallery navigation
+    function changeImage(imagePath) {
+      document.getElementById('mainImage').src = imagePath;
+
+      // Update active thumbnail
+      document.querySelectorAll('.thumbnail-nav img').forEach(img => {
+        img.classList.remove('active');
+        if (img.src.includes(imagePath.split('/').pop())) {
+          img.classList.add('active');
+        }
+      });
+    }
+
+    // Size selector
+    document.querySelectorAll('.size-btn:not(.sold-out)').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+      });
+    });
+
+    // Tab navigation
+    document.querySelectorAll('.tab-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const tabName = header.dataset.tab;
+
+        // Remove active class from all headers and contents
+        document.querySelectorAll('.tab-header').forEach(h => h.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+
+        // Add active class to clicked header and corresponding content
+        header.classList.add('active');
+        document.getElementById(tabName).classList.add('active');
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        const isActive = item.classList.contains('active');
+
+        // Close all FAQ items
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+          item.classList.add('active');
+          question.querySelector('.faq-icon').textContent = '−';
+        } else {
+          question.querySelector('.faq-icon').textContent = '+';
+        }
+      });
+    });
+
+    // FOMO: XL sells out after 15 seconds
+    setTimeout(() => {
+      const xlButton = document.getElementById('sizeXL');
+      if (xlButton) {
+        xlButton.classList.add('sold-out');
+        xlButton.disabled = true;
+        xlButton.innerHTML = 'XL<span class="sold-out-label">sold out</span>';
+
+        const notification = document.getElementById('fomoNotification');
+        notification.classList.add('show');
+        setTimeout(() => notification.classList.remove('show'), 3000);
+      }
+    }, 15000);
+
+    // Smooth scroll to sections
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
   </script>
 </body>
 </html>

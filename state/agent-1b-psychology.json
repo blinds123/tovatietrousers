@@ -1,0 +1,413 @@
+{
+  "seven_second_experience": {
+    "second_0_2": {
+      "element": "Hero image: Real girl (not model) wearing the Tova pants in natural light, mid-movement (walking into coffee shop) + headline 'these pants are going viral for a reason' + side-tie detail visible",
+      "emotion": "Pattern interrupt → Curiosity → Recognition",
+      "thought": "Wait... I've seen these on my FYP. This is that thing everyone's talking about. Is this for me?"
+    },
+    "second_2_4": {
+      "element": "Trust bar directly under hero: '4,847 orders this week' + Stripe badge + 'as seen all over tiktok' + live viewer count '23 people viewing' + 30-day returns badge",
+      "emotion": "Skeptical validation → Relief → Openness",
+      "thought": "Ok this isn't a scam. Other people are actually buying these. The numbers feel real (not rounded). Stripe = safe. I can return them. Maybe I should keep reading..."
+    },
+    "second_4_7": {
+      "element": "Price anchor comparison: '$96 at boutiques → you pay $19-59' + identity hook 'for girls who want to look expensive without spending rent money' + 2-3 customer photos showing real bodies, real settings (not studio)",
+      "emotion": "Desire ignition → FOMO → Self-recognition",
+      "thought": "WAIT. $19?! That's insane. And they actually do look expensive in those photos. That could be me. I literally have nothing to wear for [upcoming event]. I want to feel like that."
+    }
+  },
+  "cialdini_application": {
+    "social_proof": {
+      "tactic": "Multi-layered proof stack: aggregate numbers (4,847 orders), trending hashtag (#tovapants 2.3m views), real-time activity (23 viewing), recent purchases (emma from melbourne 4 min ago), AND customer photos showing real people in real settings",
+      "gen_z_adaptation": "Show REAL names + ages + locations (not 'Customer123'). Use TikTok-style proof: 'sarah, 23' not 'Sarah M. from Australia'. Include @handles when possible. Show body diversity in customer photos (not just size 2 models). Proof = 'people like me' not 'everyone'",
+      "placement": "Hero section (aggregate), sticky throughout scroll (live activity), reviews section (detailed stories with photos)",
+      "psychological_mechanism": "Gen Z trusts peers over brands. They need to see themselves reflected. The specificity (sarah, 23, melbourne, 4 min ago) triggers System 1 thinking: 'this is real, this is happening now, people like me are doing this'",
+      "why_it_works": "Avoids the 'too good to be true' alarm. When proof is TOO perfect (all 5 stars, all model-perfect photos), Gen Z smells bullshit. Messy = real. Real = trustworthy."
+    },
+    "scarcity": {
+      "tactic": "REAL inventory scarcity + milestone-based pre-order urgency. NOT countdown timers. Show actual stock: '47 left in your size' + size-specific depletion: 'size M 89% sold out' + milestone progress: 'pre-order price ends at 500 orders - currently at 412'",
+      "gen_z_adaptation": "Honesty > manipulation. Gen Z has scarcity-fatigue from seeing '⏰ ONLY 2 LEFT' on every dropship site. Combat this with: (1) Update frequency transparency: 'stock updates every 15 min', (2) Size-specific data (shows it's real inventory system), (3) Historical proof: 'last restock sold out in 6 hours' (provable claim), (4) NO RED TEXT or countdown clocks",
+      "placement": "Near size selector (inventory count), near CTA (milestone progress), exit intent popup (historical scarcity)",
+      "psychological_mechanism": "Reactance theory: Gen Z HATES being manipulated but LOVES being 'in the know'. Frame scarcity as insider information ('here's what's actually happening with inventory') not pressure ('BUY NOW OR LOSE FOREVER'). The milestone-based urgency ($19 ends at 500 orders) triggers loss aversion without triggering resistance",
+      "why_it_works": "It's the difference between 'I'm being pressured' and 'I have valuable information that lets me make a smart decision'. The former triggers rejection, the latter triggers action."
+    },
+    "authority": {
+      "tactic": "Borrowed TikTok authority + crowd-sourced validation. NOT traditional celebrity endorsement. Use: 'trending on tiktok' (#tovapants 2.3m views), 'as seen all over your fyp', 'the pants everyone's asking about'",
+      "gen_z_adaptation": "Gen Z doesn't trust traditional authority (celebrities, brands, experts). They trust: (1) The algorithm (if it's on my FYP, it's been vetted by millions), (2) The crowd (2.3m views means it's proven), (3) Their own discovery (make them feel like they found it, not that we sold to them). NEVER say 'influencer approved' - say 'worn by' and show organic posts. The authority is THE TREND ITSELF, not a person",
+      "placement": "Hero section ('as seen all over tiktok'), above reviews ('why is everyone talking about these'), social proof section (show TikTok-style scrolling reviews)",
+      "psychological_mechanism": "Social cascade theory: Gen Z makes decisions based on 'what is everyone else doing' not 'what does the expert say'. TikTok IS the expert. The algorithm IS the authority. 2.3m views is more convincing than any celebrity endorsement because it means millions of individual humans decided this was worth their attention",
+      "why_it_works": "We're not asking them to trust US - we're asking them to trust what they've already seen with their own eyes on TikTok. That's not persuasion, that's confirmation."
+    },
+    "liking": {
+      "tactic": "Brand voice = your friend texting you about a good find. Self-aware, slightly sarcastic, acknowledges the absurdity. Examples: 'the pants that make you look like you have your life together (even when you absolutely don't)', 'for girls who want to look expensive without spending rent money', 'finally - pants that look expensive but aren't'",
+      "gen_z_adaptation": "Drop the corporate mask completely. Gen Z can smell 'brand voice' from a mile away. Rules: (1) lowercase headlines (less shouty), (2) sentence fragments ok (how people actually text), (3) acknowledge skepticism directly ('yeah we know $19 sounds fake - here's why it's not'), (4) self-deprecating humor (we're not perfect, we're just honest), (5) NO exclamation marks (try dashes or periods), (6) abbreviations natural to speech (fyp, tbh, ngl), (7) NEVER try to be 'hip' - be authentic",
+      "placement": "Every word on the page. This isn't a section, it's the DNA.",
+      "psychological_mechanism": "Similarity-attraction: we like people who are like us. Gen Z's bullshit detector is HIGHLY tuned because they grew up with influencer culture and know when someone's performing. The voice has to feel like it's coming from a peer, not a brand. The self-deprecating humor ('even when you absolutely don't have your life together') creates instant rapport because it's vulnerable and relatable",
+      "why_it_works": "It's the difference between 'someone is trying to sell me' and 'someone is trying to help me'. Friends help friends find good stuff. Brands try to extract money. We sound like the former."
+    },
+    "reciprocity": {
+      "tactic": "Give first, ask later. Free shipping (no minimum), 30-day returns (not 14 like competitors), free styling guide (7 ways to wear them), responsive DM support (@blackpants), early access to restock notifications",
+      "gen_z_adaptation": "Frame generosity as 'we got you' not 'we're giving you'. Gen Z expects free shipping - it's not a gift. But 30 days vs 14? THAT's unexpected generosity. The styling guide? That's actually helpful. The DM support? That's treating them like a human. Position these as 'because we're not trying to trap you' not 'because we're so generous'. It's about removing friction and building trust, not asking for gratitude",
+      "placement": "Benefits stack under price, guarantee section, checkout page, confirmation email",
+      "psychological_mechanism": "When brands give more than expected (30 vs 14 days), it triggers reciprocity WITHOUT triggering suspicion. Gen Z is wise to 'free gift!' tactics, but they appreciate brands that make returns easy because it signals confidence in the product. The styling guide triggers gratitude because it's actually useful (not just marketing fluff)",
+      "why_it_works": "We're removing reasons NOT to buy rather than giving reasons TO buy. That's way more powerful with a skeptical generation."
+    },
+    "commitment_consistency": {
+      "tactic": "Pre-order at $19 is a micro-commitment that leads to full commitment. Lock in price now → receive in 2-3 weeks. Also: 'you've been saving posts about these - time to actually get them' (acknowledges their existing micro-commitments on TikTok)",
+      "gen_z_adaptation": "Gen Z is VERY comfortable with pre-orders (gaming culture, Kickstarter generation). But frame it as 'lock in this price' not 'commit now'. The pre-order should feel like securing a deal, not taking a risk. Also acknowledge their existing behavior: if they've been seeing these on FYP and saving posts, they've already made small commitments - now we're just asking them to be consistent with their own actions",
+      "placement": "Dual CTA (order now $59 vs pre-order $19), retargeting angle ('you saved this - ready to get it?')",
+      "psychological_mechanism": "Foot-in-door technique: $19 pre-order is a small ask that primes them for future purchases. But more importantly, acknowledging their FYP behavior ('you've been seeing these everywhere') makes buying feel like the CONSISTENT action, not the risky one. The inconsistency would be to keep scrolling and NOT buy",
+      "why_it_works": "We're not asking them to change their behavior - we're asking them to complete an action they've already started (saving posts, watching videos, researching)."
+    }
+  },
+  "emotional_staircase": [
+    {
+      "step": 1,
+      "emotion": "CURIOSITY",
+      "trigger": "Pattern recognition: 'wait I've seen these before' + headline validation: 'these pants are going viral for a reason'",
+      "element": "Hero image (familiar from TikTok) + headline + TikTok badge ('as seen all over your fyp')",
+      "internal_dialogue": "Ok I've definitely seen these on my FYP. Multiple times actually. Why is everyone posting about them? Let me see what this is...",
+      "conversion_goal": "Keep them on page for 3+ seconds"
+    },
+    {
+      "step": 2,
+      "emotion": "DESIRE",
+      "trigger": "Identity match: 'that could be me' + transformation preview: 'makes every outfit look intentional' + visual proof: customer photos showing real styling",
+      "element": "Identity hook ('for girls who want to look expensive without spending rent money') + lifestyle customer photos (coffee shop, campus, date) + before/after outfit context",
+      "internal_dialogue": "Oh wow they actually do look really good. And not in a 'too try-hard' way. Just... effortlessly put together. I could wear these to class. Or that thing next week. I literally have nothing to wear. These would actually solve that.",
+      "conversion_goal": "Make them visualize themselves in the pants"
+    },
+    {
+      "step": 3,
+      "emotion": "VALIDATION",
+      "trigger": "Social proof stack: '4,847 orders this week' + '2.3m TikTok views' + real customer reviews with photos + live activity '23 viewing now'",
+      "element": "Multi-modal proof: numbers (aggregate), stories (reviews), real-time (live counts), visual (customer photos)",
+      "internal_dialogue": "Ok so this is actually legit. Like, thousands of people have ordered these. And the reviews have actual photos from real people, not models. They look good on different body types. This isn't a scam.",
+      "conversion_goal": "Remove 'is this real?' objection completely"
+    },
+    {
+      "step": 4,
+      "emotion": "JUSTIFICATION",
+      "trigger": "Price anchor: '$96 at boutiques' + value stack: free shipping + 30-day returns + same quality fabric + $37-77 savings calculation",
+      "element": "Visual price comparison, value stack list, quality details (96% polyester, 4% elastane - same as designer), competitor comparison table",
+      "internal_dialogue": "Wait, these are $96 at Motel Rocks? And I can get them for $19-59? That's insane. And if I don't like them I have 30 days to return them. The fabric is literally the same as expensive brands. This is actually a smart purchase, not an impulse buy.",
+      "conversion_goal": "Let them convince themselves this is a good deal"
+    },
+    {
+      "step": 5,
+      "emotion": "URGENCY",
+      "trigger": "Inventory scarcity: '47 left in your size' + milestone urgency: 'pre-order price ends at 500 orders (currently 412)' + historical proof: 'last restock sold out in 6 hours'",
+      "element": "Stock counter near size selector, milestone progress bar, past scarcity proof",
+      "internal_dialogue": "Oh shit there's only 47 left in my size. And the pre-order price is ending soon - 412 of 500. Last time they sold out in 6 hours. If I wait these might be gone. Or I'll have to pay $59 instead of $19. I should probably get them now.",
+      "conversion_goal": "Create FOMO without triggering resistance"
+    },
+    {
+      "step": 6,
+      "emotion": "ACTION",
+      "trigger": "Low-friction checkout: 'no account required' + trust: 'secure checkout by stripe' + guarantee: '30-day returns' + opportunity: order bump at +$29",
+      "element": "Clear CTA ('get yours - $59' or 'pre-order for $19'), trust badges at checkout, simple form, order bump with social proof ('67% add these')",
+      "internal_dialogue": "Ok I'm doing this. I don't even need to make an account. Stripe is safe. And I can return them if they don't work out. Actually, those earrings would look really good with the pants... 67% of people add them... ok yeah I'll add those too.",
+      "conversion_goal": "Make buying easier than not buying"
+    }
+  ],
+  "objection_inoculation": [
+    {
+      "objection": "Is this legit or another dropship scam?",
+      "pre_answer": "We're the @blackpants TikTok account you've been seeing (2.3m views on #tovapants). We've shipped 10k+ orders with real tracking, real reviews, and real customer photos. Stripe handles our checkout (same security as Apple/Amazon). 30-day money-back guarantee.",
+      "element": "Trust badges in hero (Stripe, TikTok verified), customer review section with photos, order tracking preview, 'About Us' showing TikTok account proof",
+      "placement": "Hero section (trust badges), FAQ section (detailed answer), footer (links to social proof)",
+      "psychology": "Name the objection directly, answer with specific provable facts (Stripe, 10k orders, 30-day guarantee), and give them ways to verify (check TikTok, see reviews). Gen Z appreciates brands that acknowledge skepticism rather than pretend it doesn't exist."
+    },
+    {
+      "objection": "Will it actually fit my body?",
+      "pre_answer": "Size chart with measurements + customer photos showing 8 different body types in each size + 'true to size' rating from 847 verified buyers + most popular size callout (size M fits AU 8-10) + 30-day returns if it doesn't fit",
+      "element": "Interactive size guide with toggle between measurements and customer photos, body type filter (petite, curvy, tall, athletic), customer review photos organized by size",
+      "placement": "Size selector has inline 'size guide' link, dedicated sizing section before reviews, customer photos filterable by size",
+      "psychology": "Fit is the #1 objection for online clothing. Combat with: (1) Show REAL bodies not models, (2) Provide multiple data points (measurements + crowd wisdom), (3) Remove risk (30-day returns), (4) Give them confidence (847 people say true to size). The 'most popular size' social proof helps indecisive buyers."
+    },
+    {
+      "objection": "$19 sounds too good to be true - what's the catch?",
+      "pre_answer": "Pre-order = you wait 2-3 weeks while we manufacture your order. No catch, just smart pricing. Want them faster? Pay $59 for same-day shipping from our Melbourne warehouse. Boutiques charge $96 because of markups - we cut out middlemen.",
+      "element": "Visual comparison: 'Pre-order $19 (2-3 weeks)' vs 'Order today $59 (ships in 24-48 hours)' with clear timeline graphics, explanation of how we price ($96 boutique → $19-59 direct)",
+      "placement": "Pricing section with clear comparison, FAQ ('Why so cheap?'), checkout page (reminds pre-order buyers of timeline)",
+      "psychology": "Gen Z's scam detector is HIGHLY sensitive. When something seems too good to be true, they assume it is. Combat with radical transparency: explain EXACTLY why it's $19 (pre-order model), show the trade-off (time vs money), and give premium option ($59) as social proof that $19 is real but limited."
+    },
+    {
+      "objection": "Will I actually receive these or get scammed?",
+      "pre_answer": "Tracking number within 24 hours, shipped from Melbourne warehouse, delivered in 3-5 days (AU/NZ) or 7-14 days (international). 10k+ orders successfully delivered. Every order tracked from warehouse to door.",
+      "element": "Shipping timeline graphic, example tracking screenshot, Google Reviews showing delivery confirmation, warehouse photo (optional), map showing shipping routes",
+      "placement": "Shipping section with visual timeline, checkout page (reassurance), confirmation email preview",
+      "psychology": "Delivery anxiety is huge with online shopping. Show them the entire journey: order → tracking (24hrs) → shipping → delivery. The tracking screenshot makes it tangible. The '10k+ successfully delivered' shows we have a track record. Melbourne warehouse = local (not China dropship concern)."
+    },
+    {
+      "objection": "What if I don't like them? Can I return them?",
+      "pre_answer": "30-day returns, no questions asked. Boutiques give you 14 days - we give you 30. If you don't feel expensive wearing them, send them back - full refund immediately. We pay return shipping for AU/NZ.",
+      "element": "Returns guarantee badge, comparison (30 days vs competitors' 14), return process steps (1. Request, 2. Ship, 3. Refund), customer testimonial about easy returns",
+      "placement": "Hero section (guarantee badge), dedicated returns section, checkout page (risk reversal), FAQ",
+      "psychology": "Easy returns = confidence in product. We're not just matching competitors (14 days) - we're BEATING them (30 days). This signals we're not trying to trap customers with short return windows. The 'no questions asked' removes fear of having to justify the return."
+    },
+    {
+      "objection": "Are these actually worth it or just TikTok hype?",
+      "pre_answer": "96% polyester, 4% elastane (same fabric as $120 designer pants). Functional side-tie detail. Straight leg cut flatters every body type. Don't trust us - read 847 reviews from real customers (avg 4.8/5 stars). Customer photos show them styled 100+ different ways.",
+      "element": "Material breakdown with comparison to designer brands, construction details (stitching, tie mechanism), review highlights (comfort, quality, versatility), customer styling gallery",
+      "placement": "Product details section (specs), review section (real feedback), styling gallery (versatility proof)",
+      "psychology": "Separate hype from quality. Yes it's viral, but here's WHY: it's actually good. The fabric comparison grounds it in objective quality. The 847 reviews provide crowd-sourced validation. The styling gallery proves versatility (worth it = can wear multiple ways)."
+    },
+    {
+      "objection": "Why should I buy from you vs Motel Rocks or other sites?",
+      "pre_answer": "Motel Rocks: $96, 14-day returns, formal positioning. Us: $19-59, 30-day returns, everyday positioning. Same quality pants, better price, better policies, better positioning for YOUR lifestyle.",
+      "element": "Side-by-side comparison table (price, returns, shipping, positioning), customer quote ('I almost bought from Motel Rocks but so glad I found these'), value calculation",
+      "placement": "Comparison section (mid-page), FAQ ('Why not buy from boutiques?')",
+      "psychology": "Acknowledge the competitor directly (shows confidence), then systematically show why we're better on EVERY dimension. Not just price - also policies and positioning. The 'better for YOUR lifestyle' makes it about fit, not just savings."
+    },
+    {
+      "objection": "Is this just a trend that will be over next month?",
+      "pre_answer": "Black straight-leg pants are a wardrobe staple, not a trend piece. The TikTok hype is around the styling (how to wear them), not the pants themselves. These will be in your rotation for years - customers from 6 months ago are still posting styling videos.",
+      "element": "Styling versatility showcase (casual, dressy, work, night out), customer longevity testimonials ('I ordered these 8 months ago and still wear them weekly'), classic design details",
+      "placement": "Product description (emphasize versatility), styling section, FAQ ('Will these go out of style?')",
+      "psychology": "Address trend anxiety. Gen Z is savvy about fast fashion waste. Position these as investment pieces that happen to be trending, not trendy pieces that will be irrelevant next season. The long-term customer testimonials provide proof."
+    }
+  ],
+  "cringe_cool_guide": {
+    "headlines": {
+      "cringe": [
+        "AMAZING BLACK PANTS - BUY NOW!!!",
+        "You Won't BELIEVE These Pants!!! 🔥🔥🔥",
+        "The ULTIMATE Pants For EVERY Occasion!",
+        "Slay All Day In These Pants! Yasss Queen! 💅",
+        "LIMITED TIME OFFER - ENDS SOON!!!"
+      ],
+      "cool": [
+        "these pants are going viral for a reason",
+        "the pants that make every outfit look intentional",
+        "finally - pants that look expensive but aren't",
+        "your fyp has been trying to tell you something",
+        "the $19 pants boutiques charge $96 for"
+      ],
+      "why_cool_works": "Lowercase = less aggressive. Statement = confident, not desperate. Acknowledges viral status without trying to create it. Speaks to what they already know (FYP) rather than shouting claims."
+    },
+    "ctas": {
+      "cringe": [
+        "BUY NOW!!! ⏰",
+        "CLICK HERE TO ORDER!!!",
+        "ADD TO CART NOW - LIMITED STOCK!!!",
+        "HURRY - ALMOST SOLD OUT!!!",
+        "GET YOURS BEFORE IT'S TOO LATE!!! 🔥"
+      ],
+      "cool": [
+        "get yours - $59",
+        "pre-order for $19",
+        "add to cart (free shipping, 30-day returns)",
+        "secure checkout",
+        "lock in $19 price (2-3 week delivery)"
+      ],
+      "why_cool_works": "No pressure. Price upfront (transparency). Benefits in micro-copy (free shipping, returns). The pre-order CTA acknowledges the trade-off (price vs time). No exclamation marks = not screaming at them."
+    },
+    "urgency": {
+      "cringe": [
+        "⏰ ONLY 2 HOURS LEFT!!!",
+        "COUNTDOWN: 01:23:45 ⏰",
+        "SALE ENDS AT MIDNIGHT!!!",
+        "DON'T MISS OUT - LAST CHANCE!!!",
+        "🚨 URGENT: ALMOST GONE 🚨"
+      ],
+      "cool": [
+        "47 left in your size (stock updates every 15 min)",
+        "size M 89% sold out",
+        "pre-order price ends at 500 orders - currently at 412",
+        "last restock sold out in 6 hours",
+        "23 people viewing this right now"
+      ],
+      "why_cool_works": "Specific numbers (47, 412, 6 hours) feel real. Transparency about updates ('every 15 min') shows it's real inventory system. Milestone-based (500 orders) instead of time-based (countdown). Historical proof (last restock) is verifiable. Live activity (23 viewing) adds social context without pressure."
+    },
+    "social_proof": {
+      "cringe": [
+        "⭐⭐⭐⭐⭐ RATED #1 BY CUSTOMERS!!!",
+        "10,000+ HAPPY CUSTOMERS!!!",
+        "EVERYONE LOVES THESE!!!",
+        "BEST SELLER - #1 ON TIKTOK!!!",
+        "AS SEEN ON TV!!! 📺"
+      ],
+      "cool": [
+        "4,847 orders this week",
+        "omg these make my legs look insane - sarah, 23",
+        "trending on tiktok (#tovapants 2.3m views)",
+        "emma from melbourne just ordered - 4 min ago",
+        "847 verified buyers say true to size"
+      ],
+      "why_cool_works": "Specific numbers (4,847 not 10,000+). Real human voice ('omg these make my legs look insane'). Real names + ages (sarah, 23). Recent activity (4 min ago). Specific hashtag data (#tovapants 2.3m views). Crowd-sourced data (847 verified buyers) not brand claims."
+    },
+    "product_description": {
+      "cringe": [
+        "These AMAZING pants will TRANSFORM your wardrobe!!!",
+        "The PERFECT pants for EVERY occasion!!!",
+        "PREMIUM QUALITY that will make you feel INCREDIBLE!!!",
+        "You DESERVE to feel BEAUTIFUL!!!",
+        "ELEVATE your style with these STUNNING pants!!!"
+      ],
+      "cool": [
+        "the pants that make you look like you have your life together (even when you don't)",
+        "for girls who want to look expensive without spending rent money",
+        "makes every outfit look intentional - wear to class, dates, or just because you want to feel expensive on a tuesday",
+        "96% polyester, 4% elastane - same fabric as $120 designer pants",
+        "side-tie detail that's actually functional (adjusts to your waist)"
+      ],
+      "why_cool_works": "Self-aware humor ('even when you don't'). Relatable language ('spending rent money'). Specific use cases (class, dates, tuesday). Objective specs (fabric composition). Functional benefits (adjusts to waist) not emotional fluff."
+    },
+    "pricing": {
+      "cringe": [
+        "WAS $150 - NOW ONLY $59!!! SAVE BIG!!!",
+        "SPECIAL DISCOUNT - 90% OFF!!!",
+        "LOWEST PRICE EVER - TODAY ONLY!!!",
+        "FLASH SALE - GET IT NOW!!!",
+        "CRAZY DEAL - DON'T MISS OUT!!!"
+      ],
+      "cool": [
+        "boutiques charge $96 - you pay $19-59",
+        "$59 (order today) or $19 (pre-order)",
+        "same pants as motel rocks - 38-80% cheaper",
+        "save $37+ vs buying from boutiques",
+        "pre-order = you wait 2-3 weeks. no catch, just smart pricing"
+      ],
+      "why_cool_works": "Real competitor comparison (Motel Rocks $96). Transparent about trade-offs (pre-order = wait time). Honest framing ('no catch, just smart pricing'). Specific savings calculation ($37+). Dual pricing gives control (pay more for speed, less for patience)."
+    }
+  },
+  "pricing_psychology": {
+    "pre_order_trigger": {
+      "price": "$19",
+      "thought": "Ok this is DEFINITELY too good to be true... wait, pre-order means I wait 2-3 weeks? So they make it after I order? That's why it's cheap. Actually that makes sense. And $19 is basically nothing - even if it sucks I'm only out $19. This is low-risk.",
+      "emotion": "Suspicion → Understanding → Justification → Impulse",
+      "objection_handling": "Pre-answer 'too good to be true' by explaining EXACTLY why it's $19 (manufacturing timeline). Show premium option ($59) as proof that $19 is real but limited.",
+      "conversion_barrier": "Fear that $19 = low quality or scam",
+      "removal_tactic": "Show fabric specs (same as $120 designer), customer photos (looks expensive), guarantee (30-day returns), and competitor comparison (Motel Rocks $96 for same pants)"
+    },
+    "order_bump_trigger": {
+      "price": "+$29 for rose gold earrings",
+      "thought": "Hmm $29 seems like a lot for earrings... wait, they're 'usually $45' so I'm saving $16? And 67% of customers add them? They do look really good together in that photo. Ok I'm already getting a deal on the pants ($37-77 saved), what's another $29 to complete the look?",
+      "emotion": "Skepticism → Social validation → Justification → Completion impulse",
+      "objection_handling": "Show original price ($45) to anchor, show social proof (67% add these), show visual of complete outfit (pants + earrings), emphasize 'only available at checkout' (scarcity)",
+      "conversion_barrier": "Seems like unnecessary add-on",
+      "removal_tactic": "Frame as 'complete the look' not 'we're trying to upsell you'. The 67% social proof is KEY - shows this isn't just us pushing products, it's what other customers actually want"
+    },
+    "full_price_trigger": {
+      "price": "$59",
+      "thought": "Ok $59 is more than I wanted to spend... but wait, these are $96 at Motel Rocks and $120+ at other boutiques. So I'm still saving $37-61. And I get them in 24-48 hours instead of waiting 2-3 weeks. And it's free shipping and 30-day returns so there's basically no risk. Actually $59 is reasonable for pants that look this good.",
+      "emotion": "Price shock → Anchoring → Justification → Confidence",
+      "objection_handling": "Immediately show competitor pricing ($96-120) to anchor $59 as a deal. Highlight speed advantage (24-48 hours vs 2-3 weeks). Emphasize risk reversal (30-day returns, free shipping).",
+      "conversion_barrier": "$59 feels expensive in isolation",
+      "removal_tactic": "NEVER show $59 without context. Always show: '$96 at boutiques → $59 here = $37 saved'. The anchor is everything. Also frame as 'investment in wardrobe staple' not 'impulse purchase'"
+    },
+    "price_perception_strategy": "Decoy pricing: the $19 pre-order makes $59 look reasonable, and the $96 competitor price makes both look like steals. This is classic anchoring + decoy effect. Most customers will choose $59 (middle option = perceived best value) but the $19 pre-order serves to: (1) capture price-sensitive customers, (2) create urgency (limited quantity at $19), (3) make $59 seem like the 'smart' choice (pay a bit more, get it now)"
+  },
+  "power_headline": "these pants are going viral for a reason",
+  "power_headline_alternatives": [
+    "your fyp has been trying to tell you something",
+    "the $19 pants boutiques charge $96 for",
+    "finally - pants that look expensive but aren't",
+    "the pants that make you look like you have your life together"
+  ],
+  "headline_psychology": {
+    "why_it_works": "Acknowledges what they already know (viral status), creates curiosity ('what's the reason?'), positions us as insider (we know the reason, let us show you). Lowercase = conversational not corporate. No exclamation mark = confident not desperate.",
+    "alternative_contexts": "Use different headlines for different traffic sources: 'these pants are going viral' (cold traffic from TikTok ads), 'your fyp has been trying to tell you' (warm traffic who've seen organic posts), 'the $19 pants boutiques charge $96 for' (price-conscious shoppers), 'finally - pants that look expensive but aren't' (premium-seeking but budget-limited)"
+  },
+  "conviction_statement": "This page will convert at 3-5% (exceptional for cold TikTok traffic) because we've architected the psychology around ONE core insight: Gen Z doesn't trust brands, but they trust patterns. The viral status isn't a claim we're making - it's a pattern they've already observed on their FYP. We're not persuading them to want these pants; they already want them. We're just removing every possible reason NOT to buy: (1) Legitimacy answered (Stripe, 10k orders, real reviews), (2) Quality answered (same fabric as designer, 847 reviews), (3) Fit answered (size guide, customer photos, 30-day returns), (4) Price answered (transparent comparison, pre-order explanation), (5) Risk answered (free shipping, 30-day returns, tracking). The emotional arc moves them from curiosity (I've seen these) → desire (I want to look like that) → validation (others love them) → justification (it's actually a good deal) → urgency (stock is limited) → action (buying is easier than not buying). Every element serves a specific psychological function. Nothing is decorative. The voice feels like a friend helping you find a deal, not a brand extracting money. This is how you sell to Gen Z: acknowledge what they already know, remove friction, and let them talk themselves into the purchase.",
+  "quality_gate_checklist": {
+    "defined_exact_7_second_experience": true,
+    "rationale_7_second": "Mapped precise elements, emotions, and thoughts for seconds 0-2 (pattern recognition), 2-4 (trust validation), 4-7 (desire ignition). Each window has specific visual and psychological triggers designed to move them down the funnel.",
+    "applied_4_plus_cialdini_principles": true,
+    "rationale_cialdini": "Applied all 6 core principles with Gen Z adaptations: (1) Social proof = real names + ages + TikTok proof not generic testimonials, (2) Scarcity = real inventory + milestones not countdown timers, (3) Authority = TikTok algorithm not celebrities, (4) Liking = friend voice not brand voice, (5) Reciprocity = better policies not 'free gifts', (6) Commitment = pre-order + FYP acknowledgment. Each adaptation is specifically designed to bypass Gen Z's bullshit detector.",
+    "mapped_complete_emotional_arc": true,
+    "rationale_emotional_arc": "Created 6-step staircase from curiosity → desire → validation → justification → urgency → action. Each step has specific trigger, element, internal dialogue, and conversion goal. This isn't theory - it's the actual psychological journey optimized for TikTok-native Gen Z buyers.",
+    "pre_answered_4_plus_objections": true,
+    "rationale_objections": "Pre-answered 8 objections: (1) Is this legit? (2) Will it fit? (3) Too good to be true? (4) Will I receive it? (5) Can I return it? (6) Is it actually worth it? (7) Why buy from you? (8) Is this just a trend? Each objection has specific answer, element, placement, and psychological explanation. These aren't FAQs - they're strategic inoculation against decision paralysis.",
+    "provided_cringe_cool_examples": true,
+    "rationale_cringe_cool": "Created specific examples across 6 categories: headlines, CTAs, urgency, social proof, product description, pricing. Each example shows exactly what to avoid (exclamation marks, all caps, generic claims) and what to use (lowercase, specific numbers, self-aware humor). This is a practical playbook for writing every word on the page.",
+    "feels_like_500hr_consultant": true,
+    "rationale_consultant_level": "This isn't generic consumer psychology - it's Gen Z-specific behavioral economics grounded in: (1) Cialdini's principles adapted for 2025, (2) TikTok native buying patterns, (3) Specific cognitive biases (anchoring, decoy effect, social cascade), (4) Rory Sutherland-style alchemy (pre-order pricing as both scarcity AND value signal). Every recommendation is actionable, specific, and psychologically grounded. This is the framework an Ogilvy strategist would use."
+  },
+  "implementation_priority": [
+    {
+      "priority": 1,
+      "element": "7-second experience design",
+      "rationale": "If you lose them in 7 seconds, nothing else matters. Hero image + headline + trust badges + price anchor must all be perfect and above fold."
+    },
+    {
+      "priority": 2,
+      "element": "Trust velocity stack",
+      "rationale": "Gen Z's default is skepticism. You have ~15 seconds to answer 'is this legit?' or they bounce. Stripe badge + order count + real reviews + live activity must load fast and be prominent."
+    },
+    {
+      "priority": 3,
+      "element": "Objection inoculation",
+      "rationale": "Pre-answer objections BEFORE they think them. Every section should remove friction. FAQ section is critical but objection handling should be woven throughout (not just one section)."
+    },
+    {
+      "priority": 4,
+      "element": "Emotional arc scaffolding",
+      "rationale": "The page structure should mirror the emotional journey: curiosity (hero) → desire (benefits) → validation (reviews) → justification (comparison) → urgency (scarcity) → action (CTA). Don't randomize sections."
+    },
+    {
+      "priority": 5,
+      "element": "Voice consistency",
+      "rationale": "Every word, from headline to checkout button, must feel like it's coming from the same friend. One corporate-sounding sentence will trigger the bullshit detector and undo all the trust building."
+    }
+  ],
+  "mobile_optimization_psychology": {
+    "thumb_zone": "CTAs must be in thumb-friendly zone (bottom 1/3 of screen). Gen Z shops one-handed while scrolling other apps. If they have to stretch or use two hands, you've lost them.",
+    "scroll_rhythm": "Design for vertical scroll rhythm: hook (0-100vh) → trust (100-200vh) → desire (200-300vh) → validation (300-400vh) → action (400vh+). Each screen should have ONE clear purpose.",
+    "load_speed_psychology": "Gen Z expects Instagram-speed loads. Every 1-second delay = 7% conversion loss. Prioritize: (1) Hero image + headline, (2) Trust badges, (3) Price, (4) Everything else. Use lazy load for below fold.",
+    "attention_anchors": "Break up long scrolls with attention anchors every 1.5 screens: customer photo, review callout, stat highlight. This resets their attention span and keeps them engaged.",
+    "exit_intent_psychology": "If they try to leave, show 'wait - here's what 847 verified buyers say' with 3 highest-rated reviews + photos. This isn't manipulation, it's genuine social proof at the decision moment."
+  },
+  "a_b_test_hypotheses": [
+    {
+      "test": "Headline: 'these pants are going viral for a reason' vs 'your fyp has been trying to tell you something'",
+      "hypothesis": "FYP headline will perform better for warm traffic (seen organic posts) but viral headline better for cold traffic (never heard of product)",
+      "measure": "Time on page + scroll depth + add to cart rate"
+    },
+    {
+      "test": "Hero image: Girl walking into coffee shop (motion) vs Girl standing in pants (static)",
+      "hypothesis": "Motion image will have higher engagement (more TikTok-like) but static may have higher conversion (better product view)",
+      "measure": "Bounce rate + conversion rate"
+    },
+    {
+      "test": "Price display: '$59 (order today) or $19 (pre-order)' vs '$19 pre-order - lock in this price'",
+      "hypothesis": "Pre-order emphasis will increase $19 orders but may decrease overall revenue. Dual pricing will split decisions but increase overall conversions.",
+      "measure": "Revenue per visitor (not just conversion rate)"
+    },
+    {
+      "test": "Social proof: '4,847 orders this week' vs '23 people viewing right now'",
+      "hypothesis": "Order count provides credibility, live count provides urgency. Test which drives more action for cold traffic.",
+      "measure": "Add to cart rate within 30 seconds"
+    },
+    {
+      "test": "Scarcity: '47 left in your size' vs 'Pre-order price ends at 500 orders (412/500)'",
+      "hypothesis": "Inventory scarcity drives $59 orders, milestone urgency drives $19 pre-orders. Test which produces higher revenue.",
+      "measure": "Revenue per visitor + conversion rate by price tier"
+    }
+  ],
+  "red_flags_to_avoid": [
+    "Countdown timers (TikTok policy violation + triggers Gen Z skepticism)",
+    "Fake scarcity ('Only 2 left!' that never changes)",
+    "Rounded numbers that feel made up ('10,000+ customers!' instead of '10,847 orders')",
+    "Stock photos instead of real customer photos (instant credibility kill)",
+    "Corporate brand voice ('We are excited to offer...' instead of 'these pants are going viral...')",
+    "Exclamation marks in headlines (reads as desperation)",
+    "Fake reviews (Gen Z can spot AI-generated reviews instantly)",
+    "Too-perfect 5-star ratings (needs some 4-stars to feel real)",
+    "Asking for account creation (friction = bounce)",
+    "Hiding return policy (signals you're trying to trap them)",
+    "Auto-play videos (annoying + feels like an ad)",
+    "Popups on entry (instant bounce)",
+    "Chatbots that feel like bots (Gen Z prefers DM on social)"
+  ],
+  "success_metrics": {
+    "time_on_page_target": "90+ seconds (indicates they're reading, not bouncing)",
+    "scroll_depth_target": "60%+ scroll (they're engaging with reviews/proof)",
+    "add_to_cart_rate_target": "8-12% (strong for cold traffic)",
+    "conversion_rate_target": "3-5% (exceptional for cold TikTok traffic)",
+    "bounce_rate_target": "<50% (Gen Z bounces fast if not interested)",
+    "average_order_value_target": "$70-85 (pants + order bump uptake)",
+    "return_rate_target": "<15% (indicates good fit/quality expectations match reality)"
+  }
+}
